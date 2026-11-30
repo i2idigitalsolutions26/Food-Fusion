@@ -1,0 +1,1187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Food Fusion — Restaurant in Springfield, Ohio | Good Food. Good Times.</title>
+<meta name="description" content="Food Fusion is Springfield, Ohio's home for good food and good times. Browse the menu, order and pay online through Toast, see weekly specials, book catering and private parties, or order by phone at 937-917-8045." />
+<meta name="keywords" content="Food Fusion Springfield Ohio, restaurants in Springfield Ohio, food near Springfield Ohio, catering Springfield Ohio, party room rental Springfield Ohio, buffet parties Springfield Ohio, restaurant online ordering Springfield Ohio" />
+<meta property="og:title" content="Food Fusion — Springfield, Ohio" />
+<meta property="og:description" content="Good Food. Good Times. Food Fusion. Springfield, Ohio — catering, private parties, weekly specials and more." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="assets/feast.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Food Fusion","servesCuisine":"Fusion","telephone":"+1-937-917-8045","email":"foodfusion937@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Springfield","addressRegion":"OH","addressCountry":"US"},"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"11:00","closes":"22:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"11:00","closes":"21:00"}]}
+</script>
+<style>
+:root{
+  --bg:#090909; --bg2:#171717; --bg3:#1f1f1f; --card:#141414;
+  --pink:#ED1460; --pink-d:#c40e4e; --gold:#F6AD2C; --purple:#792477;
+  --white:#FFFFFF; --gray:#BDBDBD; --gray2:#8f8f8f; --line:#2a2a2a;
+  --grad:linear-gradient(120deg,var(--pink),var(--purple));
+  --shadow:0 18px 50px rgba(0,0,0,.55);
+  --glow:0 8px 30px rgba(237,20,96,.35);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:'Manrope',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.02;margin:0}
+.sec{padding:72px 0}
+.sec-head{max-width:680px;margin-bottom:34px}
+.sec-head .tag{color:var(--gold);font-weight:800;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase}
+.sec-head h2{font-size:clamp(2.1rem,5vw,3.2rem);margin:8px 0 10px}
+.sec-head p{color:var(--gray);margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;text-decoration:none;font-weight:800;font-size:.92rem;letter-spacing:.06em;text-transform:uppercase;padding:13px 26px;border-radius:999px;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;min-height:48px}
+.btn:active{transform:scale(.98)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:var(--glow)}
+.btn-pink:hover{background:var(--pink-d)}
+.btn-grad{background:var(--grad);color:#fff;box-shadow:var(--glow)}
+.btn-gold{background:var(--gold);color:#171106}
+.btn-gold:hover{background:#e09a1d}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid #4a4a4a}
+.btn-ghost:hover{border-color:var(--pink);color:#fff}
+.btn-sm{padding:9px 18px;min-height:40px;font-size:.8rem}
+.btn[disabled]{opacity:.45;cursor:not-allowed;box-shadow:none}
+.link-arrow{color:var(--gold);font-weight:700;text-decoration:none}
+.link-arrow:hover{text-decoration:underline}
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(9,9,9,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:10px 20px;max-width:1280px;margin:0 auto}
+.logo-chip{background:#fff;border-radius:10px;padding:5px 10px;display:flex;align-items:center;flex:none;cursor:pointer;border:0}
+.logo-chip img{height:44px;width:auto}
+.nav-links{display:flex;gap:4px;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav-links button{background:none;border:0;color:var(--gray);font:inherit;font-weight:700;font-size:.86rem;letter-spacing:.05em;cursor:pointer;padding:10px 12px;border-radius:8px;min-height:44px}
+.nav-links button:hover{color:#fff}
+.nav-links button.active{color:#fff;box-shadow:inset 0 -3px 0 var(--pink)}
+.nav-cta{display:flex;gap:10px;align-items:center;margin-left:8px}
+.icon-btn{position:relative;background:var(--bg3);border:1px solid var(--line);color:#fff;border-radius:999px;width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-size:1rem;padding:0}
+.burger{display:none}
+@media(max-width:900px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#0e0e0e;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 16px 16px}
+  .nav-links.open{display:flex}
+  .nav-links button{text-align:left}
+  .burger{display:inline-flex}
+  .nav .btn-order-nav{display:none}
+}
+/* ---------- Views ---------- */
+.view{display:none}
+.view.on{display:block}
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,9,9,.55),rgba(9,9,9,.88) 78%),linear-gradient(100deg,rgba(9,9,9,.85) 30%,rgba(9,9,9,.15))}
+.hero-in{position:relative;padding:84px 0 76px;max-width:760px}
+.hero-logo{background:#fff;border-radius:16px;padding:12px 18px;display:inline-block;margin-bottom:26px;box-shadow:var(--shadow)}
+.hero-logo img{height:92px;width:auto}
+.hero h1{font-size:clamp(3rem,9vw,5.6rem)}
+.hero h1 .p{color:var(--pink)}
+.hero h1 .g{color:var(--gold)}
+.hero p.lede{color:#e6e6e6;font-size:1.13rem;max-width:560px;margin:18px 0 28px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero-sub{margin-top:22px;color:var(--gray);font-size:.95rem}
+.hero-sub a{color:#fff;font-weight:700}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.chip{border:1px solid #3d3d3d;background:rgba(23,23,23,.75);border-radius:999px;padding:7px 14px;font-size:.85rem;color:#e8e8e8}
+.chip b{color:var(--gold)}
+/* ---------- Cards / grids ---------- */
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:960px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.g3,.g4,.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.card .ph{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .bd{padding:20px}
+.card h3{font-size:1.45rem;margin-bottom:6px}
+.card p{color:var(--gray);margin:0 0 12px;font-size:.95rem}
+.price{color:var(--gold);font-weight:800;font-size:1.05rem}
+.badge{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--gold);color:#171106}
+.badge.pink{background:var(--pink);color:#fff}
+.badge.soon{background:#333;color:#d8d8d8}
+.badge.out{background:#3a3a3a;color:#ffb3c6;border:1px dashed var(--pink)}
+.tbd{border:1.5px dashed #4c4c4c;border-radius:10px;padding:12px 14px;color:var(--gray);font-size:.9rem;background:#101010}
+.tbd b{color:#fff}
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.split img.r{border-radius:var(--radius);width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:12px}
+.split p{color:var(--gray)}
+.tick{list-style:none;padding:0;margin:16px 0;display:grid;gap:9px}
+.tick li{padding-left:28px;position:relative;color:#e8e8e8}
+.tick li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:var(--grad)}
+/* specials strip */
+.spec-card{border-top:4px solid var(--gold)}
+.spec-card.today{border-top-color:var(--pink);box-shadow:var(--glow)}
+.spec-item{display:flex;gap:12px;align-items:center;padding:10px 0}
+.spec-item img{width:64px;height:64px;flex:none;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.spec-item .nm{font-weight:700;color:#fff;line-height:1.35}
+.spec-item .pr{margin-left:auto;white-space:nowrap}
+/* today's special (menu page) */
+.today-band{background:linear-gradient(120deg,rgba(237,20,96,.16),rgba(121,36,119,.16));border:1px solid var(--pink);border-radius:var(--radius);padding:26px 28px;margin-bottom:34px}
+.today-band .tag{color:var(--gold);font-weight:800;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase}
+.today-band h2{font-size:clamp(1.9rem,4.5vw,2.7rem);margin:6px 0 4px}
+.today-band .note{color:var(--gray);font-size:.9rem;margin:14px 0 0}
+.today-items{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+@media(max-width:820px){.today-items{grid-template-columns:1fr}}
+.today-item{display:flex;gap:14px;align-items:center;background:rgba(9,9,9,.55);border:1px solid var(--line);border-radius:12px;padding:10px 14px 10px 10px}
+.today-item img{width:76px;height:76px;flex:none;object-fit:cover;border-radius:9px}
+.today-item .nm{font-weight:800;color:#fff;line-height:1.3}
+.today-item .pr{display:block;margin-top:2px}
+/* today's special — home feature treatment */
+.today-feature{padding:36px 38px;border:2px solid var(--pink);background:linear-gradient(130deg,rgba(237,20,96,.24),rgba(121,36,119,.22) 55%,rgba(246,173,44,.10));box-shadow:var(--glow)}
+.today-feature-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.today-feature .tag{font-size:.85rem}
+.today-feature h2{font-size:clamp(3rem,7vw,4.6rem);line-height:.95;margin:8px 0 2px}
+.today-feature h2 .day-accent{color:var(--gold)}
+.today-feature .note{font-size:.95rem}
+.today-items-lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px;margin-top:24px}
+.today-card{background:rgba(9,9,9,.62);border:1px solid rgba(255,255,255,.16);border-radius:14px;overflow:hidden}
+.today-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.today-card-bd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px}
+.today-card .nm{font-weight:800;font-size:1.14rem;color:#fff;line-height:1.3}
+.today-card .pr{font-size:1.4rem;white-space:nowrap}
+@media(max-width:620px){.today-feature{padding:26px 20px}.today-feature-head .btn{width:100%}}
+/* game day at the venue */
+.gd-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:20px;align-items:stretch}
+@media(max-width:820px){.gd-grid{grid-template-columns:1fr}}
+.gd-fig{margin:0;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.gd-ph{position:relative;flex:1;min-height:300px}
+.gd-ph.set-h{aspect-ratio:4/3;flex:none}
+.gd-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gd-fig figcaption{padding:20px 22px 22px}
+.gd-fig h3{font-size:1.7rem;margin-bottom:4px}
+.gd-fig p{color:var(--gray);margin:0;font-size:.96rem}
+@media(max-width:820px){.gd-ph.set-h{aspect-ratio:4/3}.gd-ph.tall{aspect-ratio:4/5;flex:none;min-height:0}}
+/* menu toolbar */
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.toolbar input[type="search"]{flex:1;min-width:200px;background:var(--bg3);border:1px solid var(--line);color:#fff;border-radius:999px;padding:11px 18px;font:inherit}
+.pill{border:1px solid var(--line);background:var(--bg2);color:var(--gray);border-radius:999px;padding:9px 16px;font:inherit;font-weight:700;font-size:.86rem;cursor:pointer;min-height:42px}
+.pill.on{background:var(--pink);border-color:var(--pink);color:#fff}
+/* forms */
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){form .row{grid-template-columns:1fr}}
+label.f{display:block;margin-bottom:14px;font-weight:700;font-size:.88rem}
+label.f span{display:block;margin-bottom:6px}
+label.f input,label.f select,label.f textarea{width:100%;background:var(--bg3);border:1px solid var(--line);border-radius:10px;color:#fff;padding:11px 13px;font:inherit;font-weight:500}
+label.f textarea{min-height:96px;resize:vertical}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.form-note{color:var(--gray2);font-size:.85rem}
+.success{background:#12291a;border:1px solid #2c6b41;color:#c9f2d6;border-radius:10px;padding:14px 16px;margin-top:14px;display:none}
+.success.show{display:block}
+/* food / drinks tabs */
+.type-tabs{display:flex;gap:6px;background:var(--bg3);border:1px solid var(--line);border-radius:999px;padding:5px;max-width:560px;margin-bottom:10px}
+.type-tabs button{flex:1;border:0;background:transparent;color:var(--gray);font:inherit;font-weight:800;font-size:1.02rem;letter-spacing:.03em;padding:12px 14px;border-radius:999px;cursor:pointer;min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap}
+.type-tabs button .count{font-size:.74rem;font-weight:800;letter-spacing:.02em;background:rgba(255,255,255,.14);color:inherit;padding:3px 9px;border-radius:999px}
+.type-tabs button.on{background:var(--pink);color:#fff;box-shadow:var(--glow)}
+.type-tabs button.on .count{background:rgba(0,0,0,.22)}
+.type-tabs button[data-type-tab="drinks"].on{background:var(--purple);box-shadow:0 8px 30px rgba(121,36,119,.45)}
+@media(max-width:520px){.type-tabs{max-width:none}.type-tabs button{font-size:.95rem;padding:11px 8px}}
+/* footer */
+footer{background:#050505;border-top:1px solid var(--line);padding:56px 0 30px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:30px}
+@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.foot-grid{grid-template-columns:1fr}}
+footer h3{font-size:1.25rem;margin-bottom:12px;color:#fff}
+footer a{color:var(--gray);text-decoration:none}
+footer a:hover{color:var(--gold)}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer p{color:var(--gray);font-size:.93rem}
+.foot-logo{background:#fff;border-radius:12px;padding:10px 14px;display:inline-block;margin-bottom:14px}
+.foot-logo img{height:74px;width:auto}
+.socials{display:flex;gap:10px;margin-top:14px}
+.socials a{width:44px;height:44px;border-radius:999px;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:#fff;text-decoration:none;font-size:.8rem}
+.socials a:hover{border-color:var(--pink);color:var(--pink)}
+.copyright{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;color:var(--gray2);font-size:.85rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* floating order */
+.float-order{position:fixed;left:16px;right:16px;bottom:16px;z-index:70;display:none;text-align:center}
+@media(max-width:760px){.float-order.show{display:block} body{padding-bottom:86px}}
+/* cookie */
+.cookie{position:fixed;left:0;right:0;bottom:0;z-index:95;background:#151515;border-top:1px solid var(--line);padding:10px 16px;box-shadow:var(--shadow);display:none}
+.cookie.show{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
+.cookie p{margin:0;color:var(--gray);font-size:.88rem}
+/* page hero (subpages) */
+.page-hero{padding:56px 0 8px}
+.page-hero h1{font-size:clamp(2.6rem,7vw,4.2rem)}
+.page-hero h1 em{font-style:normal;color:var(--pink)}
+.page-hero p{color:var(--gray);max-width:640px}
+.notice{background:linear-gradient(120deg,rgba(237,20,96,.14),rgba(121,36,119,.14));border:1px solid rgba(237,20,96,.45);border-radius:var(--radius);padding:18px 20px}
+.notice b{color:#fff}
+.notice p{color:#e3d7e6;margin:4px 0 0}
+.hours-table{width:100%;border-collapse:collapse}
+.hours-table td{padding:9px 4px;border-bottom:1px solid var(--line);color:var(--gray)}
+.hours-table td:last-child{text-align:right;color:#fff;font-weight:700}
+.reveal{animation:up .5s ease both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.reveal{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <button class="logo-chip" data-nav="home" aria-label="Food Fusion — home">
+      <img src="assets/logo.jpg" alt="Food Fusion Restaurant logo" />
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <button data-nav="home" class="active">Home</button>
+      <button data-nav="menu">Menu</button>
+      <button data-nav="specials">Weekly Specials</button>
+      <button data-nav="catering">Catering</button>
+      <button data-nav="parties">Private Parties</button>
+      <button data-nav="contact">Contact</button>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-pink btn-sm btn-order-nav" href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Order Online</a>
+      <button class="icon-btn burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= HOME ================= -->
+<section class="view on" id="view-home">
+  <div class="hero">
+    <div class="hero-bg"><img src="assets/feast.jpg" alt="A table full of colorful fusion dishes being shared at Food Fusion" /></div>
+    <div class="wrap hero-in reveal">
+      <span class="hero-logo"><img src="assets/logo.jpg" alt="Food Fusion Restaurant logo" /></span>
+      <h1>GOOD FOOD.<br /><span class="g">GOOD TIMES.</span><br /><span class="p">FOOD FUSION.</span></h1>
+      <p class="lede">Springfield, Ohio's spot for bold flavors and gatherings worth remembering — dine in, order ahead, cater your next event, or book the party room and let us handle the food.</p>
+      <div class="hero-btns">
+        <a class="btn btn-pink" href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Order Online on Toast</a>
+        <button class="btn btn-ghost" data-nav="menu">Explore Our Menu</button>
+      </div>
+      <p class="hero-sub">Planning something bigger? <a href="#" data-nav="catering">Catering</a> · <a href="#" data-nav="parties">Private Parties</a> · <a href="tel:+19379178045">Call 937-917-8045</a></p>
+      <div class="hero-meta">
+        <span class="chip">📍 <b>Springfield, Ohio</b></span>
+        <span class="chip">📞 <b>937-917-8045</b></span>
+        <span class="chip">✉️ <b>foodfusion937@gmail.com</b></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap" style="padding-top:56px">
+    <div class="today-band today-feature" style="margin-bottom:0">
+      <div class="today-feature-head">
+        <div>
+          <span class="tag">Today's Special</span>
+          <h2><span class="today-day-name">Today</span><span class="day-accent">'s Specials</span></h2>
+        </div>
+        <a class="btn btn-pink" href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Order on Toast</a>
+      </div>
+      <div class="today-items-lg"></div>
+      <p class="note">Our specials are the same every week — this is today's lineup from the standing weekly specials. <button class="link-arrow" data-nav="specials" style="background:none;border:0;font:inherit;cursor:pointer;padding:0">See the full week →</button></p>
+    </div>
+  </div>
+
+  <div class="wrap sec">
+    <div class="sec-head">
+      <span class="tag">From the kitchen</span>
+      <h2>Featured Favorites</h2>
+      <p>House favorites straight off the full menu — QuesaBirria, PizzaBirria and The Beast Burrito. Browse the Food and Drinks tabs on the Menu page, order and pay through Toast, or call <a class="link-arrow" href="tel:+19379178045">937-917-8045</a> to order.</p>
+    </div>
+    <div class="grid g3" id="featuredGrid"></div>
+  </div>
+
+  <div style="background:var(--bg2);border-block:1px solid var(--line)">
+    <div class="wrap sec">
+      <div class="sec-head">
+        <span class="tag">Every week</span>
+        <h2>This Week's Specials</h2>
+        <p>A different reason to stop in, seven days a week. Today's special is highlighted — full details on the Weekly Specials page.</p>
+      </div>
+      <div class="grid g4" id="homeSpecials"></div>
+      <p style="margin-top:22px"><button class="btn btn-gold" data-nav="specials">See All Weekly Specials</button></p>
+    </div>
+  </div>
+
+  <div class="wrap sec">
+    <div class="sec-head">
+      <span class="tag">Game day</span>
+      <h2>Game Day at Food Fusion</h2>
+      <p>Two fixtures of game day at the venue: the Browns Backers, who watch the game here, and Fuego, the dancing robot.</p>
+    </div>
+    <div class="gd-grid">
+      <figure class="gd-fig">
+        <div class="gd-ph set-h"><img src="assets/browns-backers.jpg" alt="The Browns Backers — Browns supporters in orange gathered at tables inside Food Fusion, watching the game" loading="lazy" /></div>
+        <figcaption>
+          <h3>The Browns Backers</h3>
+          <p>The Browns Backers are a group of Browns supporters who watch the game at Food Fusion.</p>
+        </figcaption>
+      </figure>
+      <figure class="gd-fig">
+        <div class="gd-ph tall"><img src="assets/fuego.jpg" alt="Fuego, the dancing robot, in a glowing blue LED costume and light-up sombrero inside Food Fusion" loading="lazy" /></div>
+        <figcaption>
+          <h3>Meet Fuego</h3>
+          <p>Fuego is Food Fusion's dancing robot.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap sec">
+    <div class="split">
+      <div>
+        <span class="tag" style="color:var(--gold);font-weight:800;font-size:.78rem;letter-spacing:.22em">ORDER AHEAD</span>
+        <h2>Skip the Wait — Order on Toast</h2>
+        <p>Food Fusion now takes online orders through Toast. Head to our Toast ordering page to place your order and pay online — your order goes straight to the restaurant through Toast.</p>
+        <ul class="tick">
+          <li>Order from the full menu on Toast</li>
+          <li>Pay online through Toast at checkout</li>
+          <li>Prefer to call? Reach us at 937-917-8045</li>
+        </ul>
+        <a class="btn btn-grad" href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Order on Toast</a>
+      </div>
+      <img class="r" src="assets/burger.jpg" alt="A gourmet burger and fries served at a restaurant table" />
+    </div>
+  </div>
+
+  <div style="background:var(--bg2);border-block:1px solid var(--line)">
+    <div class="wrap sec">
+      <div class="split">
+        <img class="r" src="assets/catering.jpg" alt="A catered buffet with chafing dishes, salads, and hot entrées" />
+        <div>
+          <span class="tag" style="color:var(--gold);font-weight:800;font-size:.78rem;letter-spacing:.22em">CATERING</span>
+          <h2>We Cater Springfield's Best Gatherings</h2>
+          <p>Corporate events, office lunches, birthdays, graduations, reunions, weddings, and community events — tell us about yours and we'll build a quote around it.</p>
+          <button class="btn btn-pink" data-nav="catering">Request a Catering Quote</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap sec">
+    <div class="split">
+      <div>
+        <span class="tag" style="color:var(--gold);font-weight:800;font-size:.78rem;letter-spacing:.22em">PRIVATE PARTIES</span>
+        <h2>Your Party. Our Room. Zero Dishes.</h2>
+        <p>Birthdays, graduations, family gatherings, and business events — Food Fusion's private party room plus buffet options made for a crowd.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-pink" data-nav="parties">Book Your Party</button>
+          <button class="btn btn-ghost" data-nav="parties" data-scroll="buffet">See Buffet Options</button>
+        </div>
+      </div>
+      <img class="r" src="assets/party.jpg" alt="Friends celebrating with a toast around a private dining table" />
+    </div>
+  </div>
+
+  <div style="background:var(--bg2);border-block:1px solid var(--line)">
+    <div class="wrap sec">
+      <div class="sec-head">
+        <span class="tag">Reviews</span>
+        <h2>Reviews — Find Us on Google</h2>
+        <p>Real reviews live on Food Fusion's Google Business Profile. Been in lately? Your review helps a local restaurant more than you'd think.</p>
+      </div>
+      <div class="notice">
+        <b>Reviews are collected on Google.</b>
+        <p>Once Food Fusion's Google Business Profile link is added here, you'll be able to read verified customer reviews and leave your own in one tap. Until then, call <a class="link-arrow" href="tel:+19379178045">937-917-8045</a> — we'd love to hear how we did.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap sec">
+    <div class="sec-head">
+      <span class="tag">Visit us</span>
+      <h2>Restaurant Information</h2>
+    </div>
+    <div class="grid g2">
+      <div class="card"><div class="bd">
+        <h3>Food Fusion</h3>
+        <p>📍 Springfield, Ohio<br /><span style="color:var(--gray2)">Street address coming soon — call for directions.</span></p>
+        <p>📞 <a class="link-arrow" href="tel:+19379178045">937-917-8045</a><br />✉️ <a class="link-arrow" href="mailto:foodfusion937@gmail.com">foodfusion937@gmail.com</a></p>
+        <p><a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Food+Fusion+Springfield+Ohio" target="_blank" rel="noopener">Get directions on Google Maps →</a></p>
+      </div></div>
+      <div class="card"><div class="bd">
+        <h3>Hours</h3>
+        <table class="hours-table">
+          <tr><td>Monday – Friday</td><td>11 AM – 10 PM</td></tr>
+          <tr><td>Saturday</td><td>11 AM – 10:30 PM</td></tr>
+          <tr><td>Sunday</td><td>11 AM – 9 PM</td></tr>
+        </table>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MENU ================= -->
+<section class="view" id="view-menu">
+  <div class="wrap page-hero">
+    <h1>THE <em>MENU</em></h1>
+    <p>The full Food Fusion menu — 262 items split into two tabs so it's easy to browse: <b style="color:#fff">Food</b> (144 dishes across 19 categories, from Rapid Fusion Lunch to sushi) and <b style="color:#fff">Drinks</b> (118 pours across 11 categories — soft drinks, cocktails, Fusion margaritas, martinis, wine, beer and top-shelf spirits). Pick a tab below, browse by category or search, then tap Order on Toast on any dish to place and pay for your order through Toast. Call <a class="link-arrow" href="tel:+19379178045">937-917-8045</a> with any questions.</p>
+    <div class="notice" style="margin-top:22px;max-width:820px"><b>Good to know before you order:</b><p><b>Rapid Fusion Lunch</b> is served 11 AM–2 PM — after 2 PM add $2.25. Add or substitute cheese sauce on any dish for $1.99, and add a cup of chicken soup for $2.00. <b>Sushi is available Thursday–Sunday only.</b> A La Carte items come with your choice of ground beef or shredded chicken, and you can swap any sauce for white cheese sauce for $2.49. Steak prices marked Market Price are confirmed when you order. <b>From the bar:</b> upgrade any draft beer to a Michelada for +$3. Alcohol is served to guests 21 and over — please enjoy responsibly.</p></div>
+  </div>
+  <div class="wrap sec" style="padding-top:26px">
+    <div class="today-band">
+      <span class="tag">Today's Special</span>
+      <h2 class="today-day-name">Today</h2>
+      <div class="today-items"></div>
+      <p class="note">Our specials are the same every week — this is today's lineup from the standing weekly specials. <button class="link-arrow" data-nav="specials" style="background:none;border:0;font:inherit;cursor:pointer;padding:0">See the full week →</button></p>
+    </div>
+    <div class="type-tabs" role="tablist" aria-label="Choose food or drinks">
+      <button type="button" class="on" data-type-tab="food" data-for="menu" role="tab" aria-selected="true">Food <span class="count">144 items</span></button>
+      <button type="button" data-type-tab="drinks" data-for="menu" role="tab" aria-selected="false">Drinks <span class="count">118 items</span></button>
+    </div>
+    <p class="form-note" id="menuTypeNote" style="margin:0 0 18px">Showing food — lunch, appetizers, entrées, sushi, kids' meals, sides and more.</p>
+    <div class="toolbar">
+      <input type="search" id="menuSearch" placeholder="Search this tab…" aria-label="Search the menu" />
+      <div id="menuCats" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+    </div>
+    <div class="grid g3" id="menuGrid"></div>
+    <p class="form-note" id="menuEmpty" hidden>No items match your search yet — try a different term or category, or check the other tab.</p>
+  </div>
+</section>
+
+<!-- ================= ORDER ================= -->
+<section class="view" id="view-order">
+  <div class="wrap page-hero">
+    <h1>ORDER <em>ONLINE</em></h1>
+    <p>Food Fusion orders are now taken through Toast — our online ordering service. Place your order and pay online through Toast, and it goes straight to the restaurant. Prefer to talk to us? Call <a class="link-arrow" href="tel:+19379178045">937-917-8045</a>.</p>
+  </div>
+  <div class="wrap sec" style="padding-top:26px">
+    <div class="notice" style="max-width:820px;margin-bottom:28px">
+      <b>Ordering now happens on Toast.</b>
+      <p>Browse the menu here if you'd like, then tap the button below to order and pay on Food Fusion's Toast page.</p>
+      <p style="margin-top:16px"><a class="btn btn-pink" href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Order &amp; Pay on Toast</a></p>
+    </div>
+    <div class="grid g3" style="max-width:980px">
+      <div class="card"><div class="bd"><h3>1 · Order on Toast</h3><p>Tap any Order Online button and you'll land on Food Fusion's Toast ordering page.</p></div></div>
+      <div class="card"><div class="bd"><h3>2 · Pay Through Toast</h3><p>Check out and pay on Toast when you place your online order.</p></div></div>
+      <div class="card"><div class="bd"><h3>3 · Or Call It In</h3><p>Still happy to take orders by phone at <a class="link-arrow" href="tel:+19379178045">937-917-8045</a>.</p></div></div>
+    </div>
+    <p style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-ghost" data-nav="menu">Browse the Menu First</button><a class="btn btn-gold" href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Go to Toast Ordering</a></p>
+  </div>
+</section>
+
+<!-- ================= SPECIALS ================= -->
+<section class="view" id="view-specials">
+  <div class="wrap page-hero">
+    <span class="tag" style="color:var(--gold);font-weight:800;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase">Same Every Week</span>
+    <h1>WEEKLY <em>SPECIALS</em></h1>
+    <p>Our standing weekly specials — the same lineup every week, Monday through Sunday. No need to check the date: find today below and that's what's on special. Today's day is highlighted in pink. Call <a class="link-arrow" href="tel:+19379178045">937-917-8045</a> or order on Toast to enjoy today's deal.</p>
+    <div class="notice" style="margin-top:22px;max-width:820px">
+      <b>Same every week</b>
+      <p>These specials repeat every week. &nbsp;·&nbsp; <b>*</b> marks a <b>Rapid Fusion lunch item</b>. &nbsp;·&nbsp; Prices as listed — sushi special on Thursday is 25% off.</p>
+    </div>
+    <p style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-pink" href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Order on Toast</a>
+      <a class="btn btn-ghost" href="tel:+19379178045">Call 937-917-8045</a>
+    </p>
+  </div>
+  <div class="wrap sec" style="padding-top:26px">
+    <p style="color:var(--gray);font-size:.9rem;margin:0 0 18px"><span style="color:var(--gold);font-weight:800">*</span> Rapid Fusion lunch item</p>
+    <div class="grid g3" id="specialsGrid"></div>
+    <p style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-pink" href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Order Online on Toast</a>
+      <a class="btn btn-ghost" href="tel:+19379178045">Call 937-917-8045</a>
+    </p>
+  </div>
+</section>
+
+<!-- ================= CATERING ================= -->
+<section class="view" id="view-catering">
+  <div class="wrap page-hero">
+    <h1><em>CATERING</em></h1>
+    <p>Food Fusion caters across Springfield and surrounding communities. Tell us about your event and we'll put together a custom quote — no pre-set packages, no invented pricing, just food built around your gathering.</p>
+  </div>
+  <div class="wrap sec" style="padding-top:30px">
+    <div class="split" style="margin-bottom:56px">
+      <img class="r" src="assets/catering.jpg" alt="Catering buffet with chafing dishes and fresh entrées ready for guests" />
+      <div>
+        <h2>Perfect For</h2>
+        <ul class="tick" style="grid-template-columns:1fr 1fr;display:grid">
+          <li>Corporate events</li><li>Office lunches</li><li>Birthday celebrations</li><li>Graduation parties</li><li>Family reunions</li><li>Community events</li><li>Weddings &amp; special occasions</li>
+        </ul>
+        <p>Catering menus and pricing are quoted per event based on your guest count and preferences. Send the inquiry below or call <a class="link-arrow" href="tel:+19379178045">937-917-8045</a>.</p>
+      </div>
+    </div>
+    <div class="sec-head"><span class="tag">Get a quote</span><h2>Request a Catering Quote</h2><p>Sending opens your email app with everything pre-filled to foodfusion937@gmail.com — just hit send.</p></div>
+    <form id="cateringForm" action="mailto:foodfusion937@gmail.com" method="post" enctype="text/plain" data-recipient="foodfusion937@gmail.com" novalidate>
+      <div class="row">
+        <label class="f"><span>Your name *</span><input required name="name" autocomplete="name" /></label>
+        <label class="f"><span>Phone *</span><input required name="phone" type="tel" autocomplete="tel" /></label>
+      </div>
+      <div class="row">
+        <label class="f"><span>Email *</span><input required name="email" type="email" autocomplete="email" /></label>
+        <label class="f"><span>Event date *</span><input required name="date" type="date" /></label>
+      </div>
+      <div class="row">
+        <label class="f"><span>Event type *</span><select required name="type"><option value="">Choose one…</option><option>Corporate event</option><option>Office lunch</option><option>Birthday</option><option>Graduation</option><option>Family reunion</option><option>Community event</option><option>Wedding</option><option>Other special occasion</option></select></label>
+        <label class="f"><span>Estimated guests *</span><input required name="guests" type="number" min="1" placeholder="e.g. 40" /></label>
+      </div>
+      <label class="f"><span>Catering preferences</span><input name="prefs" placeholder="Favorite dishes, dietary needs, service style…" /></label>
+      <label class="f"><span>Additional notes</span><textarea name="notes"></textarea></label>
+      <label class="hp" aria-hidden="true">Leave this empty<input name="company" tabindex="-1" autocomplete="off" /></label>
+      <button class="btn btn-pink" type="submit">Request a Catering Quote</button>
+      <p class="form-note" style="margin-top:10px">Sending opens your email app with your request pre-filled to foodfusion937@gmail.com.</p>
+      <div class="success" id="cateringSuccess"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= PARTIES ================= -->
+<section class="view" id="view-parties">
+  <div class="wrap page-hero">
+    <h1>PRIVATE <em>PARTIES</em></h1>
+    <p>Host it at Food Fusion. Our private party room is made for the moments that matter — you bring the people, we bring the food.</p>
+  </div>
+  <div class="wrap sec" style="padding-top:30px">
+    <div class="split" style="margin-bottom:56px">
+      <div>
+        <h2>Celebrate With Us</h2>
+        <ul class="tick" style="grid-template-columns:1fr 1fr;display:grid">
+          <li>Birthday parties</li><li>Graduation celebrations</li><li>Family gatherings</li><li>Business events</li><li>Group celebrations</li><li>Special occasions</li>
+        </ul>
+        <p>Room details, capacity, and rental terms are confirmed personally for every booking — send the inquiry below or call <a class="link-arrow" href="tel:+19379178045">937-917-8045</a> and we'll walk through your date together. Please note: a <b style="color:#fff">20% gratuity is added for all parties</b>, and buffet service requires a <b style="color:#fff">minimum of 20 guests</b>.</p>
+        <button class="btn btn-pink" data-scroll="partyFormWrap">Book Your Party</button>
+      </div>
+      <img class="r" src="assets/party.jpg" alt="A group celebrating together around a private dining table at a restaurant" />
+    </div>
+
+    <div id="buffet" style="background:linear-gradient(120deg,rgba(246,173,44,.10),rgba(237,20,96,.10));border:1px solid rgba(246,173,44,.4);border-radius:var(--radius);padding:30px;margin-bottom:56px">
+      <span class="tag" style="color:var(--gold);font-weight:800;font-size:.78rem;letter-spacing:.22em">PARTY BUFFET</span>
+      <h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin:8px 0 10px">Feed the Whole Party — Buffet Style</h2>
+      <p style="color:var(--gray);max-width:640px">Buffet service is available for private parties, built around your group's favorites. Package contents and per-person pricing are quoted custom for each event — with two house rules for every party: <b style="color:#fff">buffet requires a minimum of 20 guests</b>, and a <b style="color:#fff">20% gratuity is added for parties</b>.</p>
+      <div class="grid g3" style="margin:20px 0">
+        <div class="tbd"><b>Buffet packages</b><br />Package descriptions to be added by Food Fusion.</div>
+        <div class="tbd"><b>Per-person pricing</b><br />Quoted per event — no one-size-fits-all price list.</div>
+        <div style="border:1.5px solid var(--gold);border-radius:10px;padding:12px 14px;font-size:.9rem;background:#171106;color:#e8e8e8"><b style="color:var(--gold)">Minimum guests — 20</b><br />Buffet service is for parties of <b style="color:#fff">20 guests or more</b>.</div>
+      </div>
+      <div class="notice" style="margin-bottom:20px"><b>Good to know before you book:</b><p><b>Buffet minimum:</b> 20 guests. &nbsp;·&nbsp; <b>Gratuity:</b> 20% is added for all parties. Both apply to private party and buffet bookings and are confirmed when we quote your event.</p></div>
+      <img src="assets/catering.jpg" alt="Buffet line with hot entrées and salads ready for party guests" style="border-radius:12px;width:100%;aspect-ratio:21/8;object-fit:cover;margin-bottom:20px" />
+      <button class="btn btn-gold" data-scroll="partyFormWrap">Request a Custom Buffet Quote</button>
+    </div>
+
+    <div id="partyFormWrap">
+      <div class="sec-head"><span class="tag">Reserve your date</span><h2>Party Inquiry</h2><p>Sending opens your email app with everything pre-filled to foodfusion937@gmail.com — just hit send.</p></div>
+      <div class="notice" style="max-width:820px;margin-bottom:24px"><b>Party terms:</b><p>Buffet service requires a <b>minimum of 20 guests</b>. A <b>20% gratuity is added for parties</b> — please keep both in mind when you tell us your guest count below.</p></div>
+      <form id="partyForm" action="mailto:foodfusion937@gmail.com" method="post" enctype="text/plain" data-recipient="foodfusion937@gmail.com" novalidate>
+        <div class="row">
+          <label class="f"><span>Your name *</span><input required name="name" autocomplete="name" /></label>
+          <label class="f"><span>Phone *</span><input required name="phone" type="tel" autocomplete="tel" /></label>
+        </div>
+        <div class="row">
+          <label class="f"><span>Email *</span><input required name="email" type="email" autocomplete="email" /></label>
+          <label class="f"><span>Type of event *</span><select required name="type"><option value="">Choose one…</option><option>Birthday</option><option>Graduation</option><option>Family gathering</option><option>Business event</option><option>Group celebration</option><option>Other special occasion</option></select></label>
+        </div>
+        <div class="row">
+          <label class="f"><span>Desired date *</span><input required name="date" type="date" /></label>
+          <label class="f"><span>Preferred time</span><input name="time" type="time" /></label>
+        </div>
+        <div class="row">
+          <label class="f"><span>Estimated guests *</span><input required name="guests" type="number" min="1" placeholder="e.g. 25" /></label>
+          <label class="f"><span>Interested in buffet service?</span><select name="buffet"><option>Not sure yet</option><option>Yes — custom buffet quote</option><option>No — regular menu</option></select></label>
+        </div>
+        <label class="f"><span>Additional requests</span><textarea name="notes"></textarea></label>
+        <label class="hp" aria-hidden="true">Leave this empty<input name="company" tabindex="-1" autocomplete="off" /></label>
+        <button class="btn btn-pink" type="submit">Book Your Party</button>
+        <p class="form-note" style="margin-top:10px">Sending opens your email app with your inquiry pre-filled to foodfusion937@gmail.com.</p>
+        <div class="success" id="partySuccess"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="view" id="view-contact">
+  <div class="wrap page-hero">
+    <h1>CONTACT <em>US</em></h1>
+    <p>Questions, feedback, or planning something? Reach out — we read everything.</p>
+  </div>
+  <div class="wrap sec" style="padding-top:30px">
+    <div class="grid g2" style="align-items:start">
+      <div>
+        <div class="card" style="margin-bottom:20px"><div class="bd">
+          <h3>Food Fusion</h3>
+          <p>📍 Springfield, Ohio<br /><span style="color:var(--gray2)">Street address coming soon.</span></p>
+          <p>📞 <a class="link-arrow" href="tel:+19379178045">937-917-8045</a><br />✉️ <a class="link-arrow" href="mailto:foodfusion937@gmail.com">foodfusion937@gmail.com</a></p>
+          <p><a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Food+Fusion+Springfield+Ohio" target="_blank" rel="noopener">Find us on Google Maps →</a></p>
+          <h3 style="margin-top:18px">Hours</h3>
+          <table class="hours-table">
+            <tr><td>Monday – Friday</td><td>11 AM – 10 PM</td></tr>
+            <tr><td>Saturday</td><td>11 AM – 10:30 PM</td></tr>
+            <tr><td>Sunday</td><td>11 AM – 9 PM</td></tr>
+          </table>
+        </div></div>
+        <div class="card"><div class="bd">
+          <h3>For the Owner</h3>
+          <p>This site is built so Food Fusion can take over routine updates. Menu items, prices, photos, specials, hours, catering and party details all live in one editable list at the top of the page code. Online ordering is now connected:</p>
+          <ul class="tick">
+            <li>Toast online ordering — Order Online buttons link to Food Fusion's Toast page for ordering and payment</li>
+            <li>A form service so inquiries land in the inbox automatically</li>
+            <li>The Google Business Profile for reviews, hours, and the map listing</li>
+          </ul>
+          <p>Site by <b style="color:#fff">i2i Digital Solutions</b>.</p>
+        </div></div>
+      </div>
+      <form id="contactForm" action="mailto:foodfusion937@gmail.com" method="post" enctype="text/plain" data-recipient="foodfusion937@gmail.com" novalidate>
+        <div class="row">
+          <label class="f"><span>Your name *</span><input required name="name" autocomplete="name" /></label>
+          <label class="f"><span>Email *</span><input required name="email" type="email" autocomplete="email" /></label>
+        </div>
+        <div class="row">
+          <label class="f"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" /></label>
+          <label class="f"><span>Subject *</span><input required name="subject" placeholder="What's this about?" /></label>
+        </div>
+        <label class="f"><span>Message *</span><textarea required name="message"></textarea></label>
+        <label class="hp" aria-hidden="true">Leave this empty<input name="company" tabindex="-1" autocomplete="off" /></label>
+        <button class="btn btn-pink" type="submit">Send Message</button>
+        <p class="form-note" style="margin-top:10px">Sending opens your email app with your message pre-filled to foodfusion937@gmail.com.</p>
+        <div class="success" id="contactSuccess"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRIVACY ================= -->
+<section class="view" id="view-privacy">
+  <div class="wrap page-hero"><h1>PRIVACY <em>POLICY</em></h1></div>
+  <div class="wrap sec" style="padding-top:20px;max-width:820px">
+    <p style="color:var(--gray)">Food Fusion collects only the information you send us through inquiry forms — your name, contact details, and event information — and uses it solely to respond to you and fulfill your request. We do not sell your information. Inquiry emails are delivered to foodfusion937@gmail.com. Online orders are placed and paid for through Toast; information you enter on Toast is provided to Toast and to the restaurant so your order can be fulfilled. To ask about or remove information you've sent us directly, email us at that address.</p>
+    <p><button class="btn btn-ghost btn-sm" data-nav="home">Back to Home</button></p>
+  </div>
+</section>
+
+<!-- ================= TERMS ================= -->
+<section class="view" id="view-terms">
+  <div class="wrap page-hero"><h1>TERMS &amp; <em>CONDITIONS</em></h1></div>
+  <div class="wrap sec" style="padding-top:20px;max-width:820px">
+    <p style="color:var(--gray)">Menu items, specials, and prices shown on this website are subject to change. Online orders are placed and paid for through Food Fusion's Toast ordering page, and the menu, prices, and availability shown on Toast at checkout apply to online orders. Submitting a catering or party inquiry does not guarantee a booking until the restaurant confirms it with you directly. Weekly specials are available while supplies last and may be marked sold out at any time. Please tell us about allergies before ordering — ingredient and allergen details are confirmed by the restaurant for each dish.</p>
+    <p><button class="btn btn-ghost btn-sm" data-nav="home">Back to Home</button></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-logo"><img src="assets/logo.jpg" alt="Food Fusion Restaurant logo" /></span>
+        <p>Good food. Good times. Food Fusion — Springfield, Ohio's home for bold flavor, weekly specials, catering, and private parties.</p>
+        <div class="socials">
+          <a href="#" aria-label="Food Fusion on Facebook — link coming soon" title="Facebook — link coming soon">f</a>
+          <a href="#" aria-label="Food Fusion on Instagram — link coming soon" title="Instagram — link coming soon">ig</a>
+          <a href="#" aria-label="Food Fusion on TikTok — link coming soon" title="TikTok — link coming soon">tt</a>
+        </div>
+        <p class="form-note">Social profiles link here as soon as Food Fusion provides them.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#" data-nav="home">Home</a></li>
+          <li><a href="#" data-nav="menu">Menu</a></li>
+          <li><a href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Order Online — Toast</a></li>
+          <li><a href="#" data-nav="specials">Weekly Specials</a></li>
+          <li><a href="#" data-nav="catering">Catering</a></li>
+          <li><a href="#" data-nav="parties">Private Parties</a></li>
+          <li><a href="#" data-nav="contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>📍 Springfield, Ohio</li>
+          <li><a href="tel:+19379178045">📞 937-917-8045</a></li>
+          <li><a href="mailto:foodfusion937@gmail.com">✉️ foodfusion937@gmail.com</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Food+Fusion+Springfield+Ohio" target="_blank" rel="noopener">Directions →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <table class="hours-table">
+          <tr><td>Mon – Fri</td><td>11 AM – 10 PM</td></tr>
+          <tr><td>Saturday</td><td>11 AM – 10:30 PM</td></tr>
+          <tr><td>Sunday</td><td>11 AM – 9 PM</td></tr>
+        </table>
+        <h3 style="margin-top:20px">Legal</h3>
+        <ul>
+          <li><a href="#" data-nav="privacy">Privacy Policy</a></li>
+          <li><a href="#" data-nav="terms">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 Food Fusion · Springfield, Ohio</span>
+      <span>Website developed by <b style="color:#fff">i2i Digital Solutions</b></span>
+    </div>
+  </div>
+</footer>
+
+<a class="btn btn-pink float-order" href="https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street" target="_blank" rel="noopener">Order Online on Toast</a>
+
+<div class="cookie" id="cookieBar" role="dialog" aria-label="Cookie notice">
+  <p>We use basic cookies while you browse. No tracking cookies are active on this site yet. Online ordering and payment happen on Toast.</p>
+  <button class="btn btn-pink btn-sm" id="cookieOk" type="button">Got it</button>
+</div>
+
+<script>
+/* ============================================================
+   FOOD FUSION — EDITABLE CONTENT
+   The full menu below is loaded from Food Fusion's printed menu.
+   Set a price to null and add priceText (e.g. "Market Price") for market-priced items.
+   Set soldOut: true to mark an item or special unavailable.
+   ============================================================ */
+var CATEGORIES = ["Rapid Fusion Lunch","Appetizers","Salads & Soup","Vegetarian Entrées","Fusion Entrées","Fajitas","Quesadillas","Burritos","Off the Grill","Enchiladas","Burgers & Sandwiches","Pastas","Seafood","Sushi","Fusion Bowls","Fusion Combos","A La Carte","Little Ones (Kids)","Sides","Beverages","Cocktails","Fusion Margaritas","Martinis","Wine","Bottled Beer","Draft Beer","Tequila & Mezcal","Whiskey & Scotch","Vodka, Gin & Rum","Brandy & Cognac"];
+var CATIMG = {"Rapid Fusion Lunch":"assets/hero.jpg","Appetizers":"assets/feast.jpg","Salads & Soup":"assets/catering.jpg","Vegetarian Entrées":"assets/feast.jpg","Fusion Entrées":"assets/feast.jpg","Fajitas":"assets/hero.jpg","Quesadillas":"assets/feast.jpg","Burritos":"assets/hero.jpg","Off the Grill":"assets/hero.jpg","Enchiladas":"assets/feast.jpg","Burgers & Sandwiches":"assets/burger.jpg","Pastas":"assets/hero.jpg","Seafood":"assets/feast.jpg","Sushi":"assets/feast.jpg","Fusion Bowls":"assets/feast.jpg","Fusion Combos":"assets/catering.jpg","A La Carte":"assets/feast.jpg","Little Ones (Kids)":"assets/burger.jpg","Sides":"assets/catering.jpg","Beverages":"assets/feast.jpg","Cocktails":"assets/drink-ck11.jpg","Fusion Margaritas":"assets/drink-mg1.jpg","Martinis":"assets/drink-mt1.jpg","Wine":"assets/drink-wn3.jpg","Bottled Beer":"assets/drink-bb4.jpg","Draft Beer":"assets/drink-db3.jpg","Tequila & Mezcal":"assets/drink-tq8.jpg","Whiskey & Scotch":"assets/drink-ws10.jpg","Vodka, Gin & Rum":"assets/drink-vg8.jpg","Brandy & Cognac":"assets/drink-br2.jpg"};
+var MENU = [
+  {id:"l1", img:"assets/dish-l1.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #1", desc:"Ground beef taco and enchilada served with rice and beans.", price:9.99},
+  {id:"l2", img:"assets/dish-l2.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #2", desc:"Choice of ground beef or shredded chicken burrito served with rice and beans.", price:9.99},
+  {id:"l3", img:"assets/dish-l3.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #3", desc:"Choice of shredded chicken or ground beef quesadilla served with rice.", price:9.99},
+  {id:"l4", img:"assets/dish-l4.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #4", desc:"Chile Verde (pork) served with rice, beans and 2 corn or flour tortillas.", price:9.99},
+  {id:"l5", img:"assets/dish-l5.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #5", desc:"Taco salad with choice of shredded chicken or ground beef with beans, cheese, lettuce, tomatoes and sour cream.", price:9.99},
+  {id:"l6", img:"assets/dish-l6.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #6", desc:"Chicken fajitas served with rice, beans and tortillas.", price:11.99, options:["Substitute steak $12.99"]},
+  {id:"l7", img:"assets/dish-l7.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #7", desc:"Chicken and rice drizzled with white cheese sauce served with 2 flour or corn tortillas.", price:9.99},
+  {id:"l8", img:"assets/dish-l8.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #8", desc:"Shredded chicken or ground beef chimichanga served with rice, beans and a Fusion Salad.", price:10.99},
+  {id:"l9", img:"assets/dish-l9.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #9", desc:"Chilaquiles with tortilla chips, shredded chicken, red sauce, rice, beans and sour cream served with one egg.", price:9.99},
+  {id:"l10", img:"assets/dish-l10.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #10", desc:"Fusion burrito filled with steak, grilled onions and cheese served with rice and beans.", price:10.99},
+  {id:"l11", img:"assets/dish-l11.jpg", cat:"Rapid Fusion Lunch", name:"Rapid Fusion #11", desc:"Grilled chorizo served with two scrambled eggs and rice and beans.", price:9.99},
+  {id:"a1", img:"assets/dish-a1.jpg", cat:"Appetizers", name:"Trio Sampler", desc:"White cheese dip, house made guacamole and bean dip served with tortilla chips.", price:12.99},
+  {id:"a2", img:"assets/dish-a2.jpg", cat:"Appetizers", name:"Cheese Dip", desc:"White cheese dip served with tortilla chips.", price:7.99},
+  {id:"a3", img:"assets/dish-a3.jpg", cat:"Appetizers", name:"Guacamole Dip", desc:"House made guacamole served with tortilla chips.", price:10.99},
+  {id:"a4", img:"assets/dish-a4.jpg", cat:"Appetizers", name:"Queso Fusion", desc:"Melted cheese cooked with house made chorizo served with flour or corn tortillas.", price:10.49},
+  {id:"a5", img:"assets/dish-a5.jpg", cat:"Appetizers", name:"Bean Dip", desc:"Served with tortilla chips.", price:7.49},
+  {id:"a6", img:"assets/dish-a6.jpg", cat:"Appetizers", name:"Mozzarella Sticks (6)", desc:"Six mozzarella sticks.", price:10.75},
+  {id:"a7", img:"assets/dish-a7.jpg", cat:"Appetizers", name:"Chicharron and Guacamole", desc:"Three strips of crispy chicharron and house made guacamole.", price:12.99},
+  {id:"a8", img:"assets/dish-a8.jpg", cat:"Appetizers", name:"Pork Belly Bites", desc:"Pork belly served with honey sriracha sauce and corn tortillas.", price:10.99},
+  {id:"a9", img:"assets/dish-a9.jpg", cat:"Appetizers", name:"Cheese Nachos", desc:"Tortilla chips topped with nacho cheese.", price:10.99, options:["Half order $8.99 · Full order $10.99"]},
+  {id:"a10", img:"assets/dish-a10.jpg", cat:"Appetizers", name:"Beef Nachos", desc:"Tortilla chips topped with ground beef and cheese.", price:12.99, options:["Half order $10.99 · Full order $12.99"]},
+  {id:"a11", img:"assets/dish-a11.jpg", cat:"Appetizers", name:"Beef & Bean Nachos", desc:"Tortilla chips topped with ground beef, beans and cheese.", price:13.99, options:["Half order $11.99 · Full order $13.99"]},
+  {id:"a12", img:"assets/dish-a12.jpg", cat:"Appetizers", name:"Chicken Nachos", desc:"Tortilla chips topped with shredded chicken and cheese.", price:12.99, options:["Half order $10.99 · Full order $12.99"]},
+  {id:"a13", img:"assets/dish-a13.jpg", cat:"Appetizers", name:"937 Rolls", desc:"Three eggrolls filled with blackened chicken, black beans, and corn served with your choice of marinara, ranch or chimichurri sauce.", price:10.99},
+  {id:"a14", img:"assets/dish-a14.jpg", cat:"Appetizers", name:"Mexican Street Corn", desc:"Grilled corn on the cob slathered with mayonnaise, lime juice, chili powder and cotija cheese.", price:5.99},
+  {id:"a15", img:"assets/dish-a15.jpg", cat:"Appetizers", name:"Fusion Fries", desc:"French fries topped with melted white cheese and house made chorizo.", price:11.99},
+  {id:"sa1", img:"assets/dish-sa1.jpg", cat:"Salads & Soup", name:"Fusion Salad", desc:"Lettuce, tomato and sour cream.", price:5.99},
+  {id:"sa2", img:"assets/dish-sa2.jpg", cat:"Salads & Soup", name:"Fajita Salad", desc:"Lettuce topped with grilled onions, tomatoes, bell peppers, shredded cheese and sour cream with your choice of protein.", price:10.99, options:["Chicken $10.99 · Steak $13.99 · Shrimp $14.99 · Mix $17.99"]},
+  {id:"sa3", img:"assets/dish-sa3.jpg", cat:"Salads & Soup", name:"Maria's Chicken Salad", desc:"Mixed salad greens, grilled chicken, pinto beans, whole kernel corn, bell peppers, tomatoes, onions, cilantro, cheese, avocado and sliced jalapeños with your choice of salad dressing.", price:17.99},
+  {id:"sa4", img:"assets/dish-sa4.jpg", cat:"Salads & Soup", name:"Taco Salad", desc:"A crispy flour tortilla shell filled with lettuce, beans, ground beef or shredded chicken, tomatoes, cheese and sour cream.", price:10.99},
+  {id:"sa5", img:"assets/dish-sa5.jpg", cat:"Salads & Soup", name:"Chicken Soup", desc:"Chicken soup served with rice, pico de gallo and corn or flour tortillas.", price:9.99},
+  {id:"sa6", img:"assets/dish-sa6.jpg", cat:"Salads & Soup", name:"House Salad", desc:"Lettuce, tomatoes, onions, cucumbers, shredded cheese and croutons.", price:7.99, options:["With chicken $16.99 · With steak $17.99 · With shrimp $18.99"]},
+  {id:"v1", img:"assets/dish-v1.jpg", cat:"Vegetarian Entrées", name:"Fiesta Quesadilla", desc:"A grilled flour tortilla stuffed with beans, cheese, grilled onions, zucchini, mushrooms and bell peppers served with a Fusion salad.", price:11.99},
+  {id:"v2", img:"assets/dish-v2.jpg", cat:"Vegetarian Entrées", name:"Garden Fiesta Burrito", desc:"A flour tortilla stuffed with grilled zucchini, mushrooms, onions, bell peppers and cheese topped with melted white cheese sauce served with rice and beans.", price:11.99},
+  {id:"v3", img:"assets/dish-v3.jpg", cat:"Vegetarian Entrées", name:"Charred Veggie Fajitas", desc:"A combination of grilled zucchini, mushrooms, onions and bell peppers served with rice, beans, lettuce, pico de gallo and sour cream.", price:12.99},
+  {id:"v4", img:"assets/dish-v4.jpg", cat:"Vegetarian Entrées", name:"Garden Grub Taco Salad", desc:"A crispy flour tortilla shell filled with lettuce, beans, grilled zucchini, mushrooms, onions, bell peppers, shredded cheese and sour cream.", price:10.99},
+  {id:"f1", img:"assets/dish-f1.jpg", cat:"Fusion Entrées", name:"Wings — Traditional (10)", desc:"Ten JUMBO wings with your choice of sauce.", price:16.99, options:["Mild · Mango Habanero · Hot · Plain · Peach Hot · BBQ · Kickin' Bourbon"]},
+  {id:"f2", img:"assets/dish-f2.jpg", cat:"Fusion Entrées", name:"Wings — Boneless (10)", desc:"Ten boneless wings with your choice of sauce.", price:13.99, options:["Mild · Mango Habanero · Hot · Plain · Peach Hot · BBQ · Kickin' Bourbon"]},
+  {id:"f3", img:"assets/dish-f3.jpg", cat:"Fusion Entrées", name:"QuesaBirria", desc:"Three corn tortillas stuffed with birria meat and cheese with onions and cilantro.", price:17.99, featured:true},
+  {id:"f4", img:"assets/dish-f4.jpg", cat:"Fusion Entrées", name:"PizzaBirria", desc:"Six slices of birria with onions, cilantro, and cheese served with a cup of consome.", price:23.99, featured:true},
+  {id:"f5", img:"assets/dish-f5.jpg", cat:"Fusion Entrées", name:"Fusion Tacos", desc:"Three corn tortillas with choice of steak, chicken, chorizo, pastor or carnitas topped with onions and cilantro served with a side of tomatillo sauce.", price:17.99},
+  {id:"f6", img:"assets/dish-f6.jpg", cat:"Fusion Entrées", name:"Fusion Pollo", desc:"Grilled chicken, mushrooms, onions and spinach topped with cheese served with choice of rice OR beans, tortillas and a Fusion salad.", price:17.99},
+  {id:"f7", img:"assets/dish-f7.jpg", cat:"Fusion Entrées", name:"Pollo Ala Crema", desc:"Grilled chicken topped with choice of white cheese dip or smoky chipotle sauce with sautéed onions and mushrooms served with rice and a Fusion salad.", price:17.99},
+  {id:"f8", img:"assets/dish-f8.jpg", cat:"Fusion Entrées", name:"Pollo Con Piña", desc:"Chicken, pineapple, chorizo and ham drizzled with white cheese dip and served over a bed of rice.", price:19.99},
+  {id:"f9", img:"assets/dish-f9.jpg", cat:"Fusion Entrées", name:"Chori Pollo", desc:"Grilled chicken topped with chorizo and melted cheese served with rice and a Fusion Salad.", price:17.99},
+  {id:"f10", img:"assets/dish-f10.jpg", cat:"Fusion Entrées", name:"Alambre Fusion", desc:"Grilled steak topped with bacon, pineapple, bell pepper, onions and cheese served with choice of rice OR beans, tortillas and a Fusion salad.", price:17.99},
+  {id:"f11", img:"assets/dish-f11.jpg", cat:"Fusion Entrées", name:"Carnitas", desc:"Slow-cooked pork served with choice of rice or beans and a Fusion Salad.", price:18.99},
+  {id:"f12", img:"assets/dish-f12.jpg", cat:"Fusion Entrées", name:"Carnitas Veracruz", desc:"Grilled carnitas, onions, and jalapeños topped with lettuce served with cucumber, avocado, orange slices, tortillas.", price:18.99},
+  {id:"f13", img:"assets/dish-f13.jpg", cat:"Fusion Entrées", name:"Chimichangas", desc:"Two flour tortillas stuffed with your choice of ground beef, shredded chicken or carnitas, deep-fried and topped with cheese sauce served with choice of rice OR beans and a Fusion Salad.", price:15.99},
+  {id:"f14", img:"assets/dish-f14.jpg", cat:"Fusion Entrées", name:"Fusion Nachos", desc:"Nachos topped with white cheese dip, ground beef, shredded chicken, beans, lettuce, tomato and sour cream.", price:16.99},
+  {id:"f15", img:"assets/dish-f15.jpg", cat:"Fusion Entrées", name:"Cantina Nachos", desc:"Nachos topped with white cheese dip, carnitas, chorizo, grilled jalapeños, pico de gallo and sour cream.", price:17.99},
+  {id:"f16", img:"assets/dish-f16.jpg", cat:"Fusion Entrées", name:"Birria Nachos", desc:"Nachos served with birria meat, mozzarella cheese, sour cream, onions, cilantro and consome.", price:14.99},
+  {id:"f17", img:"assets/dish-f17.jpg", cat:"Fusion Entrées", name:"Fusion Baked Potato", desc:"Two slow-cooked baked potatoes with your choice of toppings and meat.", price:13.99, options:["Meat: steak, grilled chicken or carnitas","Toppings: sour cream, cheddar cheese, bacon bits"]},
+  {id:"f18", img:"assets/dish-f18.jpg", cat:"Fusion Entrées", name:"Milanesa", desc:"Breaded fried chicken served with fries and a Fusion salad.", price:17.99},
+  {id:"f19", img:"assets/dish-f19.jpg", cat:"Fusion Entrées", name:"Fusion Sampler", desc:"3 wings, 3 cheese sticks and cheese quesadilla served with fries.", price:16.99, options:["Add chicken to quesadilla +$1.99"]},
+  {id:"fj1", img:"assets/dish-fj1.jpg", cat:"Fajitas", name:"Fajitas Del Sur", desc:"Grilled steak, chicken and shrimp cooked with onions and bell peppers served with rice, beans, sour cream, pico de gallo and tortillas.", price:21.99},
+  {id:"fj2", img:"assets/dish-fj2.jpg", cat:"Fajitas", name:"Fajitas", desc:"Choice of grilled steak, grilled chicken or shrimp cooked with onions and bell peppers served with rice, beans, sour cream, pico de gallo and tortillas.", price:18.99},
+  {id:"fj3", img:"assets/dish-fj3.jpg", cat:"Fajitas", name:"Fajitas Como Tu", desc:"Grilled steak and chicken with onions and bell peppers served with rice, beans, sour cream, pico de gallo and tortillas.", price:19.99},
+  {id:"fj4", img:"assets/dish-fj4.jpg", cat:"Fajitas", name:"Fajitas Del Mar", desc:"Choice of grilled shrimp, tilapia or lobster with onions and bell peppers served with rice, beans, sour cream, pico de gallo and tortillas.", price:22.99},
+  {id:"fj5", img:"assets/dish-fj5.jpg", cat:"Fajitas", name:"El Pariente (for 2)", desc:"Tender grilled steak, carnitas, chicken, chorizo and shrimp served on a bed of grilled bell peppers and onions served with rice, beans and a Fusion salad.", price:39.99},
+  {id:"q1", img:"assets/dish-q1.jpg", cat:"Quesadillas", name:"Cheese or Bean Quesadilla", desc:"Served with a Fusion salad.", price:7.99},
+  {id:"q2", img:"assets/dish-q2.jpg", cat:"Quesadillas", name:"Ground Beef Quesadilla", desc:"Served with a Fusion salad.", price:9.99},
+  {id:"q3", img:"assets/dish-q3.jpg", cat:"Quesadillas", name:"Shredded Chicken Quesadilla", desc:"Served with a Fusion salad.", price:8.99},
+  {id:"q4", img:"assets/dish-q4.jpg", cat:"Quesadillas", name:"Grilled Chicken Quesadilla", desc:"Served with a Fusion salad.", price:11.99},
+  {id:"q5", img:"assets/dish-q5.jpg", cat:"Quesadillas", name:"Grilled Steak Quesadilla", desc:"Served with a Fusion salad.", price:12.99},
+  {id:"q6", img:"assets/dish-q6.jpg", cat:"Quesadillas", name:"Grilled Chicken Fajita Quesadilla", desc:"Fajita-style, cooked with onions and bell peppers, served with rice and a Fusion salad.", price:15.99},
+  {id:"q7", img:"assets/dish-q7.jpg", cat:"Quesadillas", name:"Grilled Steak Fajita Quesadilla", desc:"Fajita-style, cooked with onions and bell peppers, served with rice and a Fusion salad.", price:16.99, options:["Substitute shrimp +$1"]},
+  {id:"q8", img:"assets/dish-q8.jpg", cat:"Quesadillas", name:"Del Sur Quesadilla", desc:"Grilled steak, chicken and shrimp cooked with onions and bell peppers served with rice and a Fusion Salad.", price:18.99},
+  {id:"bu1", img:"assets/dish-bu1.jpg", cat:"Burritos", name:"Cheese or Bean Burrito", desc:"Burrito topped with creamy white cheese.", price:7.99, options:["Add ground beef +$2.00"]},
+  {id:"bu2", img:"assets/dish-bu2.jpg", cat:"Burritos", name:"Shredded Chicken Burrito", desc:"Burrito topped with creamy white cheese.", price:8.99},
+  {id:"bu3", img:"assets/dish-bu3.jpg", cat:"Burritos", name:"Grilled Chicken or Steak Burrito", desc:"Burrito topped with creamy white cheese served with a Fusion Salad.", price:11.99, options:["With steak +$1.00"]},
+  {id:"bu4", img:"assets/dish-bu4.jpg", cat:"Burritos", name:"Grilled Fajita Burrito", desc:"Choice of grilled chicken, steak (+$1), or shrimp (+$2) cooked with onions and bell peppers topped with your choice of white cheese dip, red sauce or green sauce served with rice and a Fusion Salad.", price:15.99},
+  {id:"bu5", img:"assets/dish-bu5.jpg", cat:"Burritos", name:"The Beast Burrito", desc:"Large tortilla filled with grilled chicken, steak, rice, beans, lettuce, tomatoes, sour cream, pico de gallo, guacamole, and tomatillo salsa topped with white cheese dip.", price:19.99, featured:true},
+  {id:"bu6", img:"assets/dish-bu6.jpg", cat:"Burritos", name:"Burrito Del Sur", desc:"Large tortilla filled with chicken, steak, shrimp, onions and bell peppers topped with your choice of sauce served with rice and a Fusion salad.", price:19.99},
+  {id:"bu7", img:"assets/dish-bu7.jpg", cat:"Burritos", name:"Don Juan Burrito", desc:"Tortilla filled with grilled steak and onions topped with cheese dip, chorizo and grilled shrimp served with a side of rice.", price:19.99},
+  {id:"g1", img:"assets/dish-g1.jpg", cat:"Off the Grill", name:"Chimichangas from the Grill", desc:"Two flour tortillas stuffed with grilled chicken or steak, deep-fried and topped with cheese sauce served with a Fusion salad and choice of rice or beans.", price:18.99},
+  {id:"g2", img:"assets/dish-g2.jpg", cat:"Off the Grill", name:"Carne Asada", desc:"Tender grilled steak served with rice, beans, tortillas and a Fusion salad.", price:19.99},
+  {id:"g3", img:"assets/dish-g3.jpg", cat:"Off the Grill", name:"8 oz Sirloin", desc:"Served with baked potato and a house salad.", price:null, priceText:"Market Price", options:["Steak toppings: grilled onions and mushrooms","Potato toppings: butter, sour cream, bacon bits and cheese"]},
+  {id:"g4", img:"assets/dish-g4.jpg", cat:"Off the Grill", name:"Ribeye Steak", desc:"Ribeye steak served with baked potato and a house salad.", price:null, priceText:"Market Price", options:["Steak toppings: grilled onions and mushrooms","Potato toppings: butter, sour cream, bacon bits and cheese"]},
+  {id:"g5", img:"assets/dish-g5.jpg", cat:"Off the Grill", name:"El Amigo", desc:"Ribeye steak served with rice, beans and your choice of tortillas.", price:null, priceText:"Market Price"},
+  {id:"e1", img:"assets/dish-e1.jpg", cat:"Enchiladas", name:"Mexicanas", desc:"Three enchiladas stuffed with your choice of ground beef or shredded chicken topped with cheese dip, red sauce and green sauce served with rice and a Fusion salad.", price:11.99},
+  {id:"e2", img:"assets/dish-e2.jpg", cat:"Enchiladas", name:"Suizas", desc:"Three shredded chicken enchiladas topped with green sauce and cheese dip served with rice and a Fusion salad.", price:15.99},
+  {id:"e3", img:"assets/dish-e3.jpg", cat:"Enchiladas", name:"Supremas", desc:"Four enchiladas stuffed with shredded chicken, ground beef, beans and cheese topped with lettuce, tomatoes, sour cream, red sauce and cheese.", price:16.99},
+  {id:"e4", img:"assets/dish-e4.jpg", cat:"Enchiladas", name:"Deluxe", desc:"Three enchiladas stuffed with your choice of grilled steak or chicken, one topped with red sauce, one with green sauce and one white cheese sauce served with rice and a Fusion salad.", price:17.99},
+  {id:"bn1", img:"assets/dish-bn1.jpg", cat:"Burgers & Sandwiches", name:"Hamburger & Fries", desc:"Fresh beef patties off the grill placed on a soft toasted Brioche bun with lettuce, tomato, onions and pickles.", price:13.75, options:["Add cheese +$0.25 · Add bacon +$1.75 · Add patty +$1.75"]},
+  {id:"bn2", img:"assets/dish-bn2.jpg", cat:"Burgers & Sandwiches", name:"The Fusion Burger", desc:"Fresh beef patties off the grill and pastor meat placed on a soft toasted Brioche bun with lettuce, tomato, onions, pineapple and pickles served with fries.", price:20.99},
+  {id:"bn3", img:"assets/dish-bn3.jpg", cat:"Burgers & Sandwiches", name:"Pulled Pork Sandwich", desc:"Tender, slow-cooked BBQ pulled pork served on a toasted Brioche bun served with fries.", price:13.99},
+  {id:"bn4", img:"assets/dish-bn4.jpg", cat:"Burgers & Sandwiches", name:"Philly Cheesesteak", desc:"Grilled steak, onions and peppers topped with cheese served on toasted Texas Toast with fries.", price:14.99},
+  {id:"bn5", img:"assets/dish-bn5.jpg", cat:"Burgers & Sandwiches", name:"Grilled Chicken Sandwich", desc:"Grilled Chicken breast served with lettuce, tomato, onions and fries.", price:12.99},
+  {id:"bn6", img:"assets/dish-bn6.jpg", cat:"Burgers & Sandwiches", name:"Hawaiian Grilled Chicken", desc:"Grilled chicken breast topped with ham and pineapple served with fries.", price:14.99},
+  {id:"bn7", img:"assets/dish-bn7.jpg", cat:"Burgers & Sandwiches", name:"Alambre Torta", desc:"Grilled steak, bacon, pineapple, bell peppers, onions and cheese served with fries.", price:17.99},
+  {id:"bn8", img:"assets/dish-bn8.jpg", cat:"Burgers & Sandwiches", name:"Crazy Torta", desc:"Choice of milanesa, chicken, steak, chorizo or carnitas served with lettuce, tomatoes, avocado and fries.", price:17.99},
+  {id:"p1", img:"assets/dish-p1.jpg", cat:"Pastas", name:"Fusion Alfredo", desc:"Creamy alfredo sauce made from scratch served with fettuccine pasta and grilled chicken.", price:16.99, options:["Substitute steak +$1.00 · Substitute shrimp +$2.00"]},
+  {id:"p2", img:"assets/dish-p2.jpg", cat:"Pastas", name:"Fusion Salmon", desc:"Creamy sauce made from scratch served with fettuccine pasta topped with grilled salmon.", price:22.99},
+  {id:"p3", img:"assets/dish-p3.jpg", cat:"Pastas", name:"Rivera Fusion", desc:"Creamy sauce made from scratch served with fettuccine pasta topped with shrimp, scallops and mussels.", price:17.99},
+  {id:"sf1", img:"assets/dish-sf1.jpg", cat:"Seafood", name:"Tilapia", desc:"Grilled or breaded tilapia fillet served with white rice and a Fusion salad.", price:16.49},
+  {id:"sf2", img:"assets/dish-sf2.jpg", cat:"Seafood", name:"Fish & Chips", desc:"Classic fish & chips.", price:16.49},
+  {id:"sf3", img:"assets/dish-sf3.jpg", cat:"Seafood", name:"Camarones a la Diabla", desc:"Shrimp sautéed with Diablo sauce served with white rice, Fusion salad and choice of tortillas.", price:19.99},
+  {id:"sf4", img:"assets/dish-sf4.jpg", cat:"Seafood", name:"Camarones al Mojo de Ajo", desc:"Shrimp sautéed in a garlic and buttery glaze served with white rice and a Fusion salad.", price:19.99},
+  {id:"sf5", img:"assets/dish-sf5.jpg", cat:"Seafood", name:"Coctel De Camaron", desc:"Shrimp in a cold tomato-based broth with onions, cilantro and tomato.", price:17.99},
+  {id:"sf6", img:"assets/dish-sf6.jpg", cat:"Seafood", name:"Aguachile", desc:"Choice of white, red or green sauce.", price:20.99},
+  {id:"sf7", img:"assets/dish-sf7.jpg", cat:"Seafood", name:"Tostadas de Ceviche (3)", desc:"Three tostadas with your choice of ceviche.", price:17.99, options:["Shrimp ceviche $17.99 · Fish ceviche $14.99"]},
+  {id:"sf8", img:"assets/dish-sf8.jpg", cat:"Seafood", name:"Out of the Sea Tacos", desc:"Three beer battered haddock served with cabbage and signature sauce.", price:16.99},
+  {id:"sf9", img:"assets/dish-sf9.jpg", cat:"Seafood", name:"Fish Tacos", desc:"Three grilled tilapia tacos served with sour cream, pico de gallo and signature sauce.", price:16.99},
+  {id:"sf10", img:"assets/dish-sf10.jpg", cat:"Seafood", name:"Surf and Turf", desc:"Grilled 8 oz steak and shrimp served with fries.", price:30.99},
+  {id:"su1", img:"assets/dish-su1.jpg", cat:"Sushi", name:"Fusion Roll", desc:"Cream cheese, avocado, spicy crab, shrimp tempura, eel sauce, berry sauce, sambal aioli, and white sesame seeds.", price:17.99, options:["Sushi available Thursday–Sunday only"]},
+  {id:"su2", img:"assets/dish-su2.jpg", cat:"Sushi", name:"Springfield Roll", desc:"Crab, avocado, cucumber, and cream cheese, flash fried in tempura batter, topped with spicy tuna, jalapeño, crunch and scallion.", price:17.99, options:["Sushi available Thursday–Sunday only"]},
+  {id:"su3", img:"assets/dish-su3.jpg", cat:"Sushi", name:"Coco Roll", desc:"Shrimp tempura, avocado, crab, and cream cheese topped with fried coconut and eel sauce.", price:17.99, options:["Sushi available Thursday–Sunday only"]},
+  {id:"su4", img:"assets/dish-su4.jpg", cat:"Sushi", name:"Santa Fe Roll", desc:"Deep fried shrimp, deep fried jalapeño, cucumber, and cream cheese topped with avocado and dressing.", price:15.99, options:["Sushi available Thursday–Sunday only"]},
+  {id:"su5", img:"assets/dish-su5.jpg", cat:"Sushi", name:"Culichi", desc:"Deep fried shrimp, lobster, cream cheese, jalapeño flash fried in tempura batter topped with avocado and dressing.", price:17.99, options:["Sushi available Thursday–Sunday only"]},
+  {id:"bw1", img:"assets/dish-bw1.jpg", cat:"Fusion Bowls", name:"Veggie Primavera", desc:"White rice, pinto beans, corn, avocado, zucchini, broccoli, carrots and pickled red onion.", price:16.99},
+  {id:"bw2", img:"assets/dish-bw2.jpg", cat:"Fusion Bowls", name:"Pasta Primavera", desc:"Pasta bowl with chicken, broccoli, zucchini and corn.", price:16.99},
+  {id:"bw3", img:"assets/dish-bw3.jpg", cat:"Fusion Bowls", name:"The Fusion Bowl", desc:"Choice of grilled chicken, steak, carnitas or birria with rice, beans, corn, pico de gallo and guacamole.", price:16.99},
+  {id:"cb1", img:"assets/dish-cb1.jpg", cat:"Fusion Combos", name:"2 Chile Rellenos", desc:"Cheese chile rellenos served with rice and beans.", price:15.99},
+  {id:"cb2", img:"assets/dish-cb2.jpg", cat:"Fusion Combos", name:"Burrito & Taco", desc:"Choice of ground beef or shredded chicken in one burrito and one taco served with rice and beans.", price:15.99},
+  {id:"cb3", img:"assets/dish-cb3.jpg", cat:"Fusion Combos", name:"Taco & Enchilada", desc:"Choice of ground beef or shredded chicken in one taco and one enchilada served with rice and beans.", price:15.99},
+  {id:"cb4", img:"assets/dish-cb4.jpg", cat:"Fusion Combos", name:"Enchilada & Chile Relleno", desc:"Choice of ground beef or shredded chicken in one enchilada, served with cheese chile relleno and rice and beans.", price:15.99},
+  {id:"cb5", img:"assets/dish-cb5.jpg", cat:"Fusion Combos", name:"Chicken Tamales", desc:"Two chicken tamales topped with red sauce and cheese served with rice and beans.", price:15.99},
+  {id:"ac1", img:"assets/dish-ac1.jpg", cat:"A La Carte", name:"Tacos — Hard Shell (3)", desc:"Hard shell tacos with your choice of ground beef or shredded chicken.", price:10.60, options:["One $4.25 · Three $10.60"]},
+  {id:"ac2", img:"assets/dish-ac2.jpg", cat:"A La Carte", name:"Tacos — Soft Shell (3)", desc:"Soft shell tacos with your choice of ground beef or shredded chicken.", price:12.79, options:["One $5.09 · Three $12.79"]},
+  {id:"ac3", img:"assets/dish-ac3.jpg", cat:"A La Carte", name:"Enchiladas (3)", desc:"With your choice of ground beef or shredded chicken.", price:11.79, options:["One $4.89 · Three $11.79"]},
+  {id:"ac4", img:"assets/dish-ac4.jpg", cat:"A La Carte", name:"Chimichangas (2)", desc:"With your choice of ground beef or shredded chicken.", price:12.99, options:["One $7.29 · Two $12.99"]},
+  {id:"ac5", img:"assets/dish-ac5.jpg", cat:"A La Carte", name:"Flautas (3)", desc:"With your choice of ground beef or shredded chicken.", price:10.79, options:["One $4.25 · Three $10.79"]},
+  {id:"ac6", img:"assets/dish-ac6.jpg", cat:"A La Carte", name:"Burritos (2)", desc:"With your choice of ground beef or shredded chicken.", price:11.79, options:["One $6.29 · Two $11.79"]},
+  {id:"ac7", img:"assets/dish-ac7.jpg", cat:"A La Carte", name:"Chile Relleno (1)", desc:"One chile relleno.", price:4.99},
+  {id:"ac8", img:"assets/dish-ac8.jpg", cat:"A La Carte", name:"Tamal (1)", desc:"One tamal.", price:4.99},
+  {id:"ac9", img:"assets/dish-ac9.jpg", cat:"A La Carte", name:"Tortillas (2)", desc:"Flour or corn.", price:1.99},
+  {id:"k1", img:"assets/dish-k1.jpg", cat:"Little Ones (Kids)", name:"Hamburger with Fries", desc:"Kids hamburger served with fries.", price:6.99, options:["Add cheese +$0.75"]},
+  {id:"k2", img:"assets/dish-k2.jpg", cat:"Little Ones (Kids)", name:"Cheese Quesadilla with Fries", desc:"Cheese quesadilla served with fries.", price:6.99},
+  {id:"k3", img:"assets/dish-k3.jpg", cat:"Little Ones (Kids)", name:"Chicken Nuggets with Fries", desc:"Chicken nuggets served with fries.", price:6.99},
+  {id:"k4", img:"assets/dish-k4.jpg", cat:"Little Ones (Kids)", name:"Grilled Cheese Sandwich with Fries", desc:"Grilled cheese sandwich served with fries.", price:6.99},
+  {id:"k5", img:"assets/dish-k5.jpg", cat:"Little Ones (Kids)", name:"Mini Pizza", desc:"Kids-size mini pizza.", price:6.99},
+  {id:"sd1", img:"assets/dish-sd1.jpg", cat:"Sides", name:"Lettuce", desc:"Side of fresh lettuce.", price:1.79},
+  {id:"sd2", img:"assets/dish-sd2.jpg", cat:"Sides", name:"Diced Onions", desc:"Side of diced onions.", price:1.99},
+  {id:"sd3", img:"assets/dish-sd3.jpg", cat:"Sides", name:"Jalapeño", desc:"Side of jalapeño.", price:1.99},
+  {id:"sd4", img:"assets/dish-sd4.jpg", cat:"Sides", name:"Pico de Gallo", desc:"Side of pico de gallo.", price:2.49},
+  {id:"sd5", img:"assets/dish-sd5.jpg", cat:"Sides", name:"Diced Tomatoes", desc:"Side of diced tomatoes.", price:1.99},
+  {id:"sd6", img:"assets/dish-sd6.jpg", cat:"Sides", name:"Cilantro", desc:"Side of cilantro.", price:1.79},
+  {id:"sd7", img:"assets/dish-sd7.jpg", cat:"Sides", name:"Shredded Cheese", desc:"Side of shredded cheese.", price:2.49},
+  {id:"sd8", img:"assets/dish-sd8.jpg", cat:"Sides", name:"Tomatillo Sauce", desc:"Side of tomatillo sauce.", price:2.99},
+  {id:"sd9", img:"assets/dish-sd9.jpg", cat:"Sides", name:"Dressings", desc:"Side of dressing.", price:1.49},
+  {id:"sd10", img:"assets/dish-sd10.jpg", cat:"Sides", name:"Sour Cream", desc:"Side of sour cream.", price:1.29},
+  {id:"sd11", img:"assets/dish-sd11.jpg", cat:"Sides", name:"Refried Beans", desc:"Side of refried beans.", price:3.99},
+  {id:"sd12", img:"assets/dish-sd12.jpg", cat:"Sides", name:"French Fries", desc:"Side of French fries.", price:3.99},
+  {id:"bv1", img:"assets/dish-bv1.jpg", cat:"Beverages", name:"Soft Drinks", desc:"Coke, Diet Coke, Sprite, Minute Maid, Fanta, Mello Yello, Pibb Xtra, Barq's Root Beer & Iced tea.", price:3.49},
+  {id:"bv2", img:"assets/dish-bv2.jpg", cat:"Beverages", name:"Orange Juice, Apple Juice or Milk", desc:"Orange juice, apple juice, or milk.", price:2.99, options:["Refills not included"]},
+  {id:"bv3", img:"assets/dish-bv3.jpg", cat:"Beverages", name:"Coffee", desc:"Hot coffee.", price:2.99},
+  {id:"bv4", img:"assets/dish-bv4.jpg", cat:"Beverages", name:"Jarritos", desc:"Orange, Pineapple, Lime, Fruit Punch. Topo Chico mineral water also available.", price:3.49},
+  {id:"bv5", img:"assets/dish-bv5.jpg", cat:"Beverages", name:"Bottled Water", desc:"Bottled water.", price:1.99},
+  {id:"ck1", img:"assets/drink-ck1.jpg", cat:"Cocktails", name:"Mimosa", desc:"Sparkling wine and orange juice.", price:8},
+  {id:"ck2", img:"assets/drink-ck2.jpg", cat:"Cocktails", name:"Japanese Paloma", desc:"Toki Japanese whisky, Licor 43, agave and lemon juice.", price:14},
+  {id:"ck3", img:"assets/drink-ck3.jpg", cat:"Cocktails", name:"Craft Paloma", desc:"Tequila, lime, grapefruit juice and agave with a salt rim.", price:14},
+  {id:"ck4", img:"assets/drink-ck4.jpg", cat:"Cocktails", name:"Mojito", desc:"Rum, lime, mint, simple syrup, bitters and soda water.", price:13, options:["Traditional · Raspberry · Strawberry · Peach · Mango · Piña Colada · Passionfruit"]},
+  {id:"ck5", img:"assets/drink-ck5.jpg", cat:"Cocktails", name:"Sex on the Beach", desc:"Vodka, peach schnapps, orange juice and cranberry juice.", price:13},
+  {id:"ck6", img:"assets/drink-ck6.jpg", cat:"Cocktails", name:"Long Island Iced Tea", desc:"Tequila, vodka, rum, gin, triple sec, lime juice, simple syrup and Coke.", price:14},
+  {id:"ck7", img:"assets/drink-ck7.jpg", cat:"Cocktails", name:"Tequila Sunrise", desc:"Tequila, orange juice and grenadine.", price:13},
+  {id:"ck8", img:"assets/drink-ck8.jpg", cat:"Cocktails", name:"Pink Roses", desc:"Tequila, lime juice, pineapple juice, grenadine and coconut cream.", price:13},
+  {id:"ck9", img:"assets/drink-ck9.jpg", cat:"Cocktails", name:"Manhattan", desc:"Whiskey, sweet vermouth and aromatic bitters.", price:14},
+  {id:"ck10", img:"assets/drink-ck10.jpg", cat:"Cocktails", name:"Mai Tai", desc:"Rum, lime juice, agave, orgeat and pineapple juice with a float of Don Q.", price:14},
+  {id:"ck11", img:"assets/drink-ck11.jpg", cat:"Cocktails", name:"Fusion Mule", desc:"Kikori Japanese whisky, mixed berries, yuzu, orange bitters and ginger beer.", price:14},
+  {id:"ck12", img:"assets/drink-ck12.jpg", cat:"Cocktails", name:"La Mangonada Clasica", desc:"Frozen mango with chamoy and lime, finished with a Tajin rim.", price:14},
+  {id:"ck13", img:"assets/drink-ck13.jpg", cat:"Cocktails", name:"Shark Bait", desc:"Vodka, blue Gatorade, Sprite and grenadine.", price:13},
+  {id:"ck14", img:"assets/drink-ck14.jpg", cat:"Cocktails", name:"Red Bull Mangonada", desc:"Torani mangonada, lime, Squirt and Red Bull with a Tajin rim.", price:13},
+  {id:"ck15", img:"assets/drink-ck15.jpg", cat:"Cocktails", name:"OC Mule", desc:"Orange vodka, lime, orange bitters and ginger beer.", price:13},
+  {id:"ck16", img:"assets/drink-ck16.jpg", cat:"Cocktails", name:"Chingon Mule", desc:"Tequila, lime, ginger beer and Angostura bitters.", price:13},
+  {id:"ck17", img:"assets/drink-ck17.jpg", cat:"Cocktails", name:"Luis Mule", desc:"Tito's vodka, fresh lime and ginger beer.", price:13},
+  {id:"ck18", img:"assets/drink-ck18.jpg", cat:"Cocktails", name:"Vicky's Paradise", desc:"Coconut rum, amaretto, pineapple juice, orange juice, blue curacao, Sprite and melon liqueur.", price:13},
+  {id:"ck19", img:"assets/drink-ck19.jpg", cat:"Cocktails", name:"White Russian", desc:"Vodka, coffee liqueur and heavy cream.", price:13},
+  {id:"ck20", img:"assets/drink-ck20.jpg", cat:"Cocktails", name:"Whiskey Sour", desc:"Whiskey, lemon, simple syrup, egg whites and Angostura bitters.", price:13},
+  {id:"mg1", img:"assets/drink-mg1.jpg", cat:"Fusion Margaritas", name:"Margarita Flight", desc:"A flight of margaritas in your choice of flavors.", price:20, options:["Classic · Strawberry · Mango · Blue Raspberry · Peach · Green Apple"]},
+  {id:"mg2", img:"assets/drink-mg2.jpg", cat:"Fusion Margaritas", name:"Margarita de la Sierra", desc:"Tequila, mezcal, lime juice, Gran Gala orange liqueur and agave nectar.", price:14},
+  {id:"mg3", img:"assets/drink-mg3.jpg", cat:"Fusion Margaritas", name:"Soft Serve Margarita", desc:"Frozen soft serve margarita with rotating flavors.", price:14.99, options:["Rotating flavors"]},
+  {id:"mg4", img:"assets/drink-mg4.jpg", cat:"Fusion Margaritas", name:"Cadillac Margarita", desc:"1800 tequila, lime, agave and lemon with a shot of Gran Gala orange liqueur and a Tajin rim.", price:15},
+  {id:"mg5", img:"assets/drink-mg5.jpg", cat:"Fusion Margaritas", name:"House Special Margarita", desc:"The house margarita in your choice of flavor.", price:14.99, options:["Classic · Strawberry · Mango · Blue Raspberry · Peach · Piña Colada · Green Apple · Watermelon · Guava"]},
+  {id:"mg6", img:"assets/drink-mg6.jpg", cat:"Fusion Margaritas", name:"Skinny Margarita", desc:"Patron tequila, lime, agave and soda water with a Tajin rim.", price:15},
+  {id:"mg7", img:"assets/drink-mg7.jpg", cat:"Fusion Margaritas", name:"Sunshine Margarita", desc:"Tequila, lime, wildberries, agave and soda water with a Tajin rim.", price:14},
+  {id:"mg8", img:"assets/drink-mg8.jpg", cat:"Fusion Margaritas", name:"Strawberry Jalapeño Margarita", desc:"Tequila, lemon, muddled jalapeño and strawberry with a Tajin rim.", price:14},
+  {id:"mg9", img:"assets/drink-mg9.jpg", cat:"Fusion Margaritas", name:"Smokey Margarita", desc:"Mezcal, lime and agave with a Tajin rim.", price:15, options:["Tamarindo · Lime"]},
+  {id:"mg10", img:"assets/drink-mg10.jpg", cat:"Fusion Margaritas", name:"TJ's Margarita", desc:"Cucumber-serrano infused tequila, watermelon juice, agave and lemon with a Tajin rim, topped with fresh fruit.", price:15},
+  {id:"mg11", img:"assets/drink-mg11.jpg", cat:"Fusion Margaritas", name:"The Biggest Margarita", desc:"A double cocktail — tequila, lime juice, orange juice, lemon juice, agave and mint.", price:20, options:["Classic · Strawberry · Mango · Green Apple · Blue Raspberry · Peach · Piña Colada · Watermelon · Guava"]},
+  {id:"mg12", img:"assets/drink-mg12.jpg", cat:"Fusion Margaritas", name:"Margarita Tower", desc:"A shareable margarita tower in your choice of flavor.", price:46, options:["Classic · Strawberry · Mango · Blue Raspberry · Peach · Green Apple"]},
+  {id:"mt1", img:"assets/drink-mt1.jpg", cat:"Martinis", name:"Espresso Martini", desc:"Espresso, vodka, Irish cream liqueur and Kahlua.", price:12},
+  {id:"mt2", img:"assets/drink-mt2.jpg", cat:"Martinis", name:"Classic Martini", desc:"The timeless martini, made your way.", price:12, options:["Gin or Vodka · Dry or Dirty"]},
+  {id:"mt3", img:"assets/drink-mt3.jpg", cat:"Martinis", name:"Cosmopolitan", desc:"Vodka, cranberry and orange liqueur.", price:12},
+  {id:"mt4", img:"assets/drink-mt4.jpg", cat:"Martinis", name:"Lemon Drop Martini", desc:"Vodka, triple sec, lemon juice and simple syrup.", price:13},
+  {id:"mt5", img:"assets/drink-mt5.jpg", cat:"Martinis", name:"Lychee Martini", desc:"Sake, gin, lemon juice and lychee puree.", price:14},
+  {id:"wn1", img:"assets/drink-wn1.jpg", cat:"Wine", name:"Chardonnay", desc:"A glass of chardonnay.", price:8.29},
+  {id:"wn2", img:"assets/drink-wn2.jpg", cat:"Wine", name:"Pinot Grigio", desc:"A glass of pinot grigio.", price:8.29},
+  {id:"wn3", img:"assets/drink-wn3.jpg", cat:"Wine", name:"Cabernet Sauvignon", desc:"A glass of cabernet sauvignon.", price:8.29},
+  {id:"wn4", img:"assets/drink-wn4.jpg", cat:"Wine", name:"Sauvignon Blanc", desc:"A glass of sauvignon blanc.", price:8.29},
+  {id:"wn5", img:"assets/drink-wn5.jpg", cat:"Wine", name:"Moscato", desc:"A glass of moscato.", price:8.29},
+  {id:"wn6", img:"assets/drink-wn6.jpg", cat:"Wine", name:"White Zinfandel", desc:"A glass of white zinfandel.", price:8.29},
+  {id:"wn7", img:"assets/drink-wn7.jpg", cat:"Wine", name:"Champagne", desc:"A glass of champagne.", price:8.29},
+  {id:"wn8", img:"assets/drink-wn8.jpg", cat:"Wine", name:"Rosé", desc:"A glass of rosé.", price:8.29},
+  {id:"wn9", img:"assets/drink-wn9.jpg", cat:"Wine", name:"Pinot Noir", desc:"A glass of pinot noir.", price:8.29},
+  {id:"wn10", img:"assets/drink-wn10.jpg", cat:"Wine", name:"Merlot", desc:"A glass of merlot.", price:8.29},
+  {id:"bb1", img:"assets/drink-bb1.jpg", cat:"Bottled Beer", name:"Budweiser", desc:"Budweiser, served ice cold.", price:4.29},
+  {id:"bb2", img:"assets/drink-bb2.jpg", cat:"Bottled Beer", name:"Bud Light", desc:"Bud Light, served ice cold.", price:4.29},
+  {id:"bb3", img:"assets/drink-bb3.jpg", cat:"Bottled Beer", name:"Blue Moon", desc:"Blue Moon Belgian white, served ice cold.", price:4.29},
+  {id:"bb4", img:"assets/drink-bb4.jpg", cat:"Bottled Beer", name:"Corona Extra", desc:"Corona Extra, served ice cold.", price:5.29},
+  {id:"bb5", img:"assets/drink-bb5.jpg", cat:"Bottled Beer", name:"Corona Light", desc:"Corona Light, served ice cold.", price:5.29},
+  {id:"bb6", img:"assets/drink-bb6.jpg", cat:"Bottled Beer", name:"Busch Light", desc:"Busch Light, served ice cold.", price:4.29},
+  {id:"bb7", img:"assets/drink-bb7.jpg", cat:"Bottled Beer", name:"Pacifico", desc:"Pacifico, served ice cold.", price:5.29},
+  {id:"bb8", img:"assets/drink-bb8.jpg", cat:"Bottled Beer", name:"Victoria", desc:"Victoria, served ice cold.", price:5.29},
+  {id:"bb9", img:"assets/drink-bb9.jpg", cat:"Bottled Beer", name:"XX Lager", desc:"XX Lager, served ice cold.", price:5.29},
+  {id:"bb10", img:"assets/drink-bb10.jpg", cat:"Bottled Beer", name:"Heineken", desc:"Heineken, served ice cold.", price:5.29},
+  {id:"bb11", img:"assets/drink-bb11.jpg", cat:"Bottled Beer", name:"Michelob Ultra", desc:"Michelob Ultra, served ice cold.", price:4.29},
+  {id:"bb12", img:"assets/drink-bb12.jpg", cat:"Bottled Beer", name:"Modelo Especial", desc:"Modelo Especial, served ice cold.", price:5.29},
+  {id:"bb13", img:"assets/drink-bb13.jpg", cat:"Bottled Beer", name:"Sam Adams", desc:"Sam Adams, served ice cold.", price:4.29},
+  {id:"bb14", img:"assets/drink-bb14.jpg", cat:"Bottled Beer", name:"Stella Artois", desc:"Stella Artois, served ice cold.", price:4.29},
+  {id:"bb15", img:"assets/drink-bb15.jpg", cat:"Bottled Beer", name:"Angry Orchard", desc:"Angry Orchard hard apple cider, served ice cold.", price:4.29},
+  {id:"bb16", img:"assets/drink-bb16.jpg", cat:"Bottled Beer", name:"Rhinegeist", desc:"Rhinegeist craft beer, served ice cold.", price:4.29},
+  {id:"bb17", img:"assets/drink-bb17.jpg", cat:"Bottled Beer", name:"White Claw", desc:"White Claw hard seltzer, served ice cold.", price:4.29},
+  {id:"db1", img:"assets/drink-db1.jpg", cat:"Draft Beer", name:"Bud Light", desc:"Bud Light on draft, poured ice cold.", price:5.29, options:["Upgrade to a Michelada +$3"]},
+  {id:"db2", img:"assets/drink-db2.jpg", cat:"Draft Beer", name:"Miller Lite", desc:"Miller Lite on draft, poured ice cold.", price:5.29, options:["Upgrade to a Michelada +$3"]},
+  {id:"db3", img:"assets/drink-db3.jpg", cat:"Draft Beer", name:"Modelo Especial", desc:"Modelo Especial on draft, poured ice cold.", price:7.29, options:["Upgrade to a Michelada +$3"]},
+  {id:"db4", img:"assets/drink-db4.jpg", cat:"Draft Beer", name:"Michelob Ultra", desc:"Michelob Ultra on draft, poured ice cold.", price:5.29, options:["Upgrade to a Michelada +$3"]},
+  {id:"db5", img:"assets/drink-db5.jpg", cat:"Draft Beer", name:"XX Lager", desc:"XX Lager on draft, poured ice cold.", price:7.29, options:["Upgrade to a Michelada +$3"]},
+  {id:"db6", img:"assets/drink-db6.jpg", cat:"Draft Beer", name:"Pacifico", desc:"Pacifico on draft, poured ice cold.", price:7.29, options:["Upgrade to a Michelada +$3"]},
+  {id:"tq1", img:"assets/drink-tq1.jpg", cat:"Tequila & Mezcal", name:"Don Julio 70", desc:"Añejo cristalino tequila pour.", price:14},
+  {id:"tq2", img:"assets/drink-tq2.jpg", cat:"Tequila & Mezcal", name:"Herradura Reposado", desc:"Reposado tequila pour.", price:11},
+  {id:"tq3", img:"assets/drink-tq3.jpg", cat:"Tequila & Mezcal", name:"Patron Silver", desc:"Silver tequila pour.", price:11},
+  {id:"tq4", img:"assets/drink-tq4.jpg", cat:"Tequila & Mezcal", name:"Patron Reposado", desc:"Reposado tequila pour.", price:11},
+  {id:"tq5", img:"assets/drink-tq5.jpg", cat:"Tequila & Mezcal", name:"1800 Cristalino", desc:"Añejo cristalino tequila pour.", price:12},
+  {id:"tq6", img:"assets/drink-tq6.jpg", cat:"Tequila & Mezcal", name:"1800 Silver", desc:"Silver tequila pour.", price:8},
+  {id:"tq7", img:"assets/drink-tq7.jpg", cat:"Tequila & Mezcal", name:"Jose Cuervo Reposado", desc:"Reposado tequila pour.", price:8},
+  {id:"tq8", img:"assets/drink-tq8.jpg", cat:"Tequila & Mezcal", name:"Clase Azul Reposado", desc:"Ultra-premium reposado tequila pour.", price:34},
+  {id:"tq9", img:"assets/drink-tq9.jpg", cat:"Tequila & Mezcal", name:"Ilegal Mezcal Añejo", desc:"Añejo mezcal pour.", price:12},
+  {id:"tq10", img:"assets/drink-tq10.jpg", cat:"Tequila & Mezcal", name:"Los Siete Misterios", desc:"Mezcal pour.", price:8},
+  {id:"tq11", img:"assets/drink-tq11.jpg", cat:"Tequila & Mezcal", name:"Casamigos Mezcal", desc:"Mezcal pour.", price:11},
+  {id:"ws1", img:"assets/drink-ws1.jpg", cat:"Whiskey & Scotch", name:"Jack Daniel's", desc:"Tennessee whiskey pour.", price:8},
+  {id:"ws2", img:"assets/drink-ws2.jpg", cat:"Whiskey & Scotch", name:"Jameson Irish", desc:"Irish whiskey pour.", price:8},
+  {id:"ws3", img:"assets/drink-ws3.jpg", cat:"Whiskey & Scotch", name:"Jim Beam", desc:"Bourbon pour.", price:8},
+  {id:"ws4", img:"assets/drink-ws4.jpg", cat:"Whiskey & Scotch", name:"Crown Royal", desc:"Canadian whisky pour.", price:8, options:["Apple · Peach · Regular"]},
+  {id:"ws5", img:"assets/drink-ws5.jpg", cat:"Whiskey & Scotch", name:"Crown Royal XO", desc:"Premium Canadian whisky pour.", price:11},
+  {id:"ws6", img:"assets/drink-ws6.jpg", cat:"Whiskey & Scotch", name:"Elijah Craig", desc:"Small batch bourbon pour.", price:9},
+  {id:"ws7", img:"assets/drink-ws7.jpg", cat:"Whiskey & Scotch", name:"Four Roses", desc:"Bourbon pour.", price:10},
+  {id:"ws8", img:"assets/drink-ws8.jpg", cat:"Whiskey & Scotch", name:"Western Reserve 8 Yrs", desc:"8-year whiskey pour.", price:13},
+  {id:"ws9", img:"assets/drink-ws9.jpg", cat:"Whiskey & Scotch", name:"Yellowstone Hand Picked", desc:"Hand picked bourbon pour.", price:13},
+  {id:"ws10", img:"assets/drink-ws10.jpg", cat:"Whiskey & Scotch", name:"Woodford Reserve Double Oaked", desc:"Double oaked bourbon pour.", price:12},
+  {id:"ws11", img:"assets/drink-ws11.jpg", cat:"Whiskey & Scotch", name:"Tenjaku", desc:"Japanese whisky pour.", price:8},
+  {id:"ws12", img:"assets/drink-ws12.jpg", cat:"Whiskey & Scotch", name:"Toki", desc:"Japanese whisky pour.", price:9},
+  {id:"ws13", img:"assets/drink-ws13.jpg", cat:"Whiskey & Scotch", name:"Johnnie Walker Black Label", desc:"Blended scotch whisky pour.", price:8},
+  {id:"ws14", img:"assets/drink-ws14.jpg", cat:"Whiskey & Scotch", name:"Johnnie Walker 18 Yrs", desc:"18-year blended scotch whisky pour.", price:20},
+  {id:"ws15", img:"assets/drink-ws15.jpg", cat:"Whiskey & Scotch", name:"Buchanan's 12 Year", desc:"12-year blended scotch whisky pour.", price:8},
+  {id:"ws16", img:"assets/drink-ws16.jpg", cat:"Whiskey & Scotch", name:"Buchanan's 18 Year", desc:"18-year blended scotch whisky pour.", price:16},
+  {id:"vg1", img:"assets/drink-vg1.jpg", cat:"Vodka, Gin & Rum", name:"Ciroc", desc:"Ultra-premium vodka pour.", price:8, options:["Red Berry · Pineapple · Mango"]},
+  {id:"vg2", img:"assets/drink-vg2.jpg", cat:"Vodka, Gin & Rum", name:"Ketel One", desc:"Vodka pour.", price:8},
+  {id:"vg3", img:"assets/drink-vg3.jpg", cat:"Vodka, Gin & Rum", name:"Tito's", desc:"Vodka pour.", price:8},
+  {id:"vg4", img:"assets/drink-vg4.jpg", cat:"Vodka, Gin & Rum", name:"Grey Goose", desc:"Vodka pour.", price:8},
+  {id:"vg5", img:"assets/drink-vg5.jpg", cat:"Vodka, Gin & Rum", name:"Absolut", desc:"Vodka pour.", price:8},
+  {id:"vg6", img:"assets/drink-vg6.jpg", cat:"Vodka, Gin & Rum", name:"Bombay Sapphire", desc:"London dry gin pour.", price:8},
+  {id:"vg7", img:"assets/drink-vg7.jpg", cat:"Vodka, Gin & Rum", name:"Hendrick's", desc:"Gin pour.", price:9},
+  {id:"vg8", img:"assets/drink-vg8.jpg", cat:"Vodka, Gin & Rum", name:"Empress 1908 Indigo", desc:"Indigo gin pour.", price:9},
+  {id:"vg9", img:"assets/drink-vg9.jpg", cat:"Vodka, Gin & Rum", name:"Tanqueray London", desc:"London dry gin pour.", price:11},
+  {id:"vg10", img:"assets/drink-vg10.jpg", cat:"Vodka, Gin & Rum", name:"Bacardi", desc:"Rum pour.", price:8, options:["Lime · Gold · Superior"]},
+  {id:"vg11", img:"assets/drink-vg11.jpg", cat:"Vodka, Gin & Rum", name:"Appleton Estate 8 Yrs", desc:"8-year Jamaican rum pour.", price:8},
+  {id:"vg12", img:"assets/drink-vg12.jpg", cat:"Vodka, Gin & Rum", name:"Captain Morgan", desc:"Spiced rum pour.", price:8},
+  {id:"br1", img:"assets/drink-br1.jpg", cat:"Brandy & Cognac", name:"Remy Martin VSOP", desc:"VSOP cognac pour.", price:11},
+  {id:"br2", img:"assets/drink-br2.jpg", cat:"Brandy & Cognac", name:"Remy Martin XO", desc:"XO cognac pour.", price:43},
+  {id:"br3", img:"assets/drink-br3.jpg", cat:"Brandy & Cognac", name:"Hennessy VS", desc:"VS cognac pour.", price:11},
+  {id:"br4", img:"assets/drink-br4.jpg", cat:"Brandy & Cognac", name:"Hennessy XO", desc:"XO cognac pour.", price:43}
+];
+var SPECIALS = [
+  {day:"Monday", items:[{name:"Rapid Fusion #1", price:8.99, rapid:true, img:"assets/dish-l1.jpg"},{name:"Quesadilla Del Sur", price:16.99, img:"assets/dish-q8.jpg"}]},
+  {day:"Tuesday", items:[{name:"Rapid Fusion #3", price:8.99, rapid:true, img:"assets/dish-l3.jpg"},{name:"3 Taco Plate", price:8.99, img:"assets/dish-f5.jpg"}]},
+  {day:"Wednesday", items:[{name:"Rapid Fusion #5", price:8.99, rapid:true, img:"assets/dish-l5.jpg"},{name:"Enchiladas Deluxe", price:15.99, img:"assets/dish-e4.jpg"}]},
+  {day:"Thursday", items:[{name:"Rapid Fusion #7", price:8.99, rapid:true, img:"assets/dish-l7.jpg"},{name:"Sushi", price:null, priceText:"25% off", img:"assets/dish-su1.jpg"}]},
+  {day:"Friday", items:[{name:"Rapid Fusion #2", price:8.99, rapid:true, img:"assets/dish-l2.jpg"},{name:"Chimichangas", price:13.99, img:"assets/dish-f13.jpg"},{name:"Queso Fusion", price:8.49, img:"assets/dish-a4.jpg"}]},
+  {day:"Saturday", items:[{name:"Rapid Fusion #11", price:8.99, rapid:true, img:"assets/dish-l11.jpg"},{name:"The Beast Burrito", price:17.99, img:"assets/dish-bu5.jpg"}]},
+  {day:"Sunday", items:[{name:"Rapid Fusion #9", price:8.99, rapid:true, img:"assets/dish-l9.jpg"},{name:"Birria Nachos", price:12.99, img:"assets/dish-f16.jpg"},{name:"Chicken Soup", price:8.99, img:"assets/dish-sa5.jpg"}]}
+];
+var RESTAURANT_EMAIL = "foodfusion937@gmail.com";
+var TOAST_URL = "https://www.toasttab.com/local/order/food-fusion-restaurant-1805-west-1st-street";
+
+/* ---------- Router ---------- */
+var VIEWS = ["home","menu","order","specials","catering","parties","contact","privacy","terms"];
+function go(view, scrollId){
+  VIEWS.forEach(function(v){ document.getElementById("view-"+v).classList.toggle("on", v===view); });
+  document.querySelectorAll(".nav-links button").forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-nav")===view); });
+  document.getElementById("navLinks").classList.remove("open");
+  window.scrollTo({top:0});
+  if(scrollId){ setTimeout(function(){ var el=document.getElementById(scrollId); if(el) el.scrollIntoView({behavior:"smooth",block:"start"}); }, 60); }
+}
+document.addEventListener("click", function(e){
+  var sc = e.target.closest("[data-scroll]");
+  if(sc && !sc.hasAttribute("data-nav")){ e.preventDefault(); var el2 = document.getElementById(sc.getAttribute("data-scroll")); if(el2) el2.scrollIntoView({behavior:"smooth"}); return; }
+  var t = e.target.closest("[data-nav]");
+  if(t){ e.preventDefault(); go(t.getAttribute("data-nav"), t.getAttribute("data-scroll")); }
+});
+document.getElementById("burgerBtn").addEventListener("click", function(){
+  var n = document.getElementById("navLinks"); var open = n.classList.toggle("open"); this.setAttribute("aria-expanded", open);
+});
+
+/* ---------- Menu rendering ---------- */
+function priceHTML(p, txt){ if(txt) return '<span class="price">'+txt+'</span>'; return p==null ? '<span class="price">Price TBD</span>' : '<span class="price">$'+p.toFixed(2)+'</span>'; }
+function itemCard(it, withQty){
+  var placeholder = it.placeholder===true;
+  var img = it.img || CATIMG[it.cat] || "assets/feast.jpg";
+  var alt = it.alt || ("Food Fusion — "+it.name);
+  var btnLabel = it.soldOut ? 'Sold Out' : (placeholder ? 'Menu Coming Soon' : 'Order on Toast');
+  var badge = it.soldOut ? '<span class="badge out">Sold Out</span>' : '';
+  var opts = it.options && it.options.length ? '<p style="font-size:.85rem;color:var(--gray2)">'+it.options.join(" · ")+'</p>' : '';
+  return '<article class="card"><img class="ph" src="'+img+'" alt="'+alt+'" loading="lazy" /><div class="bd">'
+    + '<div style="display:flex;justify-content:space-between;gap:10px;align-items:start"><h3>'+it.name+'</h3>'+badge+'</div>'
+    + '<p>'+it.desc+'</p>'+opts
+    + (placeholder ? '<p style="font-size:.82rem;color:var(--gray2)">Placeholder card — this becomes a real, orderable dish once Food Fusion adds its name and price.</p>' : '')
+    + '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">'+priceHTML(it.price, it.priceText)
+    + ((it.soldOut || placeholder)
+      ? '<button class="btn btn-pink btn-sm" disabled>'+btnLabel+'</button>'
+      : '<a class="btn btn-pink btn-sm" href="'+TOAST_URL+'" target="_blank" rel="noopener">'+btnLabel+'</a>')
+    + '</div></div></article>';
+}
+function renderFeatured(){
+  document.getElementById("featuredGrid").innerHTML = MENU.filter(function(i){return i.featured;}).map(function(i){return itemCard(i);}).join("");
+}
+var FOOD_CATS = ["Rapid Fusion Lunch","Appetizers","Salads & Soup","Vegetarian Entrées","Fusion Entrées","Fajitas","Quesadillas","Burritos","Off the Grill","Enchiladas","Burgers & Sandwiches","Pastas","Seafood","Sushi","Fusion Bowls","Fusion Combos","A La Carte","Little Ones (Kids)","Sides"];
+var DRINK_CATS = ["Beverages","Cocktails","Fusion Margaritas","Martinis","Wine","Bottled Beer","Draft Beer","Tequila & Mezcal","Whiskey & Scotch","Vodka, Gin & Rum","Brandy & Cognac"];
+var menuType = "food";
+function catsForType(t){ return t==="drinks" ? DRINK_CATS : FOOD_CATS; }
+function itemType(it){ return DRINK_CATS.indexOf(it.cat)>-1 ? "drinks" : "food"; }
+function syncTypeTabs(forView, current){
+  document.querySelectorAll('[data-type-tab][data-for="'+forView+'"]').forEach(function(b){
+    var on = b.getAttribute("data-type-tab")===current;
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-selected", on ? "true" : "false");
+  });
+  var note = document.getElementById("menuTypeNote");
+  if(note){
+    note.textContent = current==="drinks"
+      ? "Showing drinks — soft drinks, juices and coffee, plus cocktails, margaritas, martinis, wine, beer and spirits. Alcohol 21+ only."
+      : "Showing food — lunch, appetizers, entrées, sushi, kids' meals, sides and more.";
+  }
+}
+var menuCat = "All";
+function renderCatPills(elId, current, cats){
+  var el = document.getElementById(elId); if(!el) return;
+  var list = cats || CATEGORIES;
+  el.innerHTML = ["All"].concat(list).map(function(c){
+    return '<button class="pill'+(c===current?' on':'')+'" data-cat="'+c+'" data-for="'+elId+'">'+c+'</button>';
+  }).join("");
+}
+function renderMenu(){
+  syncTypeTabs("menu", menuType);
+  renderCatPills("menuCats", menuCat, catsForType(menuType));
+  var q = (document.getElementById("menuSearch").value||"").toLowerCase();
+  var list = MENU.filter(function(i){
+    return itemType(i)===menuType && (menuCat==="All"||i.cat===menuCat) && (i.name.toLowerCase().indexOf(q)>-1 || i.desc.toLowerCase().indexOf(q)>-1 || i.cat.toLowerCase().indexOf(q)>-1);
+  });
+  document.getElementById("menuGrid").innerHTML = list.map(function(i){return itemCard(i);}).join("");
+  var emptyEl = document.getElementById("menuEmpty");
+  emptyEl.hidden = list.length>0;
+  if(list.length===0){
+    emptyEl.textContent = q
+      ? "No "+(menuType==="drinks" ? "drinks" : "food")+" match \u201C"+q+"\u201D in this tab — try a different term or category, or check the "+(menuType==="drinks" ? "Food" : "Drinks")+" tab."
+      : "No items in this category yet — try a different category or the other tab.";
+  }
+}
+document.addEventListener("click", function(e){
+  var tt = e.target.closest("[data-type-tab]");
+  if(tt){
+    var forView = tt.getAttribute("data-for");
+    var t = tt.getAttribute("data-type-tab");
+    if(forView==="menu"){ if(menuType!==t){ menuType = t; menuCat = "All"; } renderMenu(); }
+    return;
+  }
+  var p = e.target.closest("[data-cat]");
+  if(p && p.getAttribute("data-for")==="menuCats"){ menuCat = p.getAttribute("data-cat"); renderMenu(); }
+});
+document.getElementById("menuSearch").addEventListener("input", renderMenu);
+
+/* ---------- Specials ---------- */
+function todayIdx(){ var d = new Date().getDay(); return d===0 ? 6 : d-1; } /* Mon=0 ... Sun=6 */
+function specialCard(s, i){
+  var isToday = i===todayIdx();
+  var badge = isToday ? '<span class="badge pink">Today</span>' : '<span class="badge soon">Every Week</span>';
+  var itemsHtml = (s.items || []).map(function(it, idx){
+    var displayName = (it.rapid ? '<span style="color:var(--gold)">*</span>' : '') + it.name;
+    var priceStr = it.priceText ? it.priceText : (it.price!=null ? '$'+it.price.toFixed(2) : '');
+    var border = idx < s.items.length-1 ? 'border-bottom:1px solid var(--line);' : '';
+    var thumb = it.img ? '<img src="'+it.img+'" alt="Food Fusion — '+it.name+'" loading="lazy" />' : '';
+    return '<div class="spec-item" style="'+border+'">'+thumb+'<span class="nm">'+displayName+'</span><span class="price pr">'+priceStr+'</span></div>';
+  }).join("");
+  return '<article class="card spec-card'+(isToday?' today':'')+'"><div class="bd">'
+    + '<div style="display:flex;justify-content:space-between;gap:10px;align-items:center"><span class="tag" style="color:var(--gold);font-weight:800;font-size:.82rem;letter-spacing:.18em">'+s.day.toUpperCase()+'</span>'+badge+'</div>'
+    + '<div style="margin-top:4px">'+itemsHtml+'</div>'
+    + '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px;flex-wrap:wrap"><span style="color:var(--gray2);font-size:.82rem">Same every week</span><a class="link-arrow" href="tel:+19379178045" style="font-size:.9rem">Call to order →</a></div>'
+    + '</div></article>';
+}
+function renderSpecials(){
+  document.getElementById("specialsGrid").innerHTML = SPECIALS.map(specialCard).join("");
+  document.getElementById("homeSpecials").innerHTML = [0,1,2,3].map(function(i){ return specialCard(SPECIALS[i], i); }).join("");
+  renderTodaySpecial();
+}
+function renderTodaySpecial(){
+  var s = SPECIALS[todayIdx()];
+  if(!s) return;
+  var itemsHtml = (s.items || []).map(function(it){
+    var displayName = (it.rapid ? '<span style="color:var(--gold)">*</span>' : '') + it.name;
+    var priceStr = it.priceText ? it.priceText : (it.price!=null ? '$'+it.price.toFixed(2) : '');
+    var thumb = it.img ? '<img src="'+it.img+'" alt="Food Fusion — '+it.name+'" loading="lazy" />' : '';
+    return '<div class="today-item">'+thumb+'<div><span class="nm">'+displayName+'</span><span class="price pr">'+priceStr+'</span></div></div>';
+  }).join("");
+  var itemsLgHtml = (s.items || []).map(function(it){
+    var displayName = (it.rapid ? '<span style="color:var(--gold)">*</span>' : '') + it.name;
+    var priceStr = it.priceText ? it.priceText : (it.price!=null ? '$'+it.price.toFixed(2) : '');
+    var thumb = it.img ? '<img src="'+it.img+'" alt="Food Fusion — '+it.name+'" loading="lazy" />' : '';
+    return '<article class="today-card">'+thumb+'<div class="today-card-bd"><span class="nm">'+displayName+'</span><span class="price pr">'+priceStr+'</span></div></article>';
+  }).join("");
+  document.querySelectorAll(".today-day-name").forEach(function(el){ el.textContent = s.day; });
+  document.querySelectorAll(".today-items").forEach(function(el){ el.innerHTML = itemsHtml; });
+  document.querySelectorAll(".today-items-lg").forEach(function(el){ el.innerHTML = itemsLgHtml; });
+}
+
+/* ---------- Forms -> pre-filled email to the restaurant ---------- */
+function wireForm(formId, successId, subject, fields){
+  document.getElementById(formId).addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = e.target;
+    if(f.company && f.company.value){ return; } /* honeypot */
+    var missing = [];
+    f.querySelectorAll("[required]").forEach(function(inp){ if(!inp.value.trim()) missing.push(inp); });
+    if(missing.length){ missing[0].focus(); missing[0].style.borderColor = "var(--pink)"; return; }
+    var lines = fields.map(function(pair){ return pair[0]+": "+(f.elements[pair[1]].value||"—"); });
+    var body = lines.join("\n")+"\n\nSent from the Food Fusion website.";
+    window.location.href = "mailto:"+RESTAURANT_EMAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+    var s = document.getElementById(successId);
+    s.innerHTML = "<b>Your email app should now open</b> with your request pre-filled to "+RESTAURANT_EMAIL+". Press send there to deliver it — or call <b>937-917-8045</b> and we'll take it from there.";
+    s.classList.add("show");
+  });
+}
+wireForm("cateringForm","cateringSuccess","Catering Quote Request — Food Fusion",[["Name","name"],["Phone","phone"],["Email","email"],["Event date","date"],["Event type","type"],["Estimated guests","guests"],["Catering preferences","prefs"],["Additional notes","notes"]]);
+wireForm("partyForm","partySuccess","Private Party Inquiry — Food Fusion",[["Name","name"],["Phone","phone"],["Email","email"],["Event type","type"],["Desired date","date"],["Preferred time","time"],["Estimated guests","guests"],["Buffet interest","buffet"],["Additional requests","notes"]]);
+wireForm("contactForm","contactSuccess","Website Contact — Food Fusion",[["Name","name"],["Email","email"],["Phone","phone"],["Subject","subject"],["Message","message"]]);
+
+/* ---------- Cookie notice + floating order button (appear after scrolling, never over the hero) ---------- */
+var cookieSeen = false;
+window.addEventListener("scroll", function(){
+  var y = window.scrollY || 0;
+  var fo = document.querySelector(".float-order"); if(fo) fo.classList.toggle("show", y > 480);
+  if(!cookieSeen && y > 700) document.getElementById("cookieBar").classList.add("show");
+}, {passive:true});
+document.getElementById("cookieOk").addEventListener("click", function(){ cookieSeen = true; document.getElementById("cookieBar").classList.remove("show"); });
+
+/* ---------- Init ---------- */
+renderFeatured(); renderMenu(); renderSpecials();
+if(location.hash){ var h = location.hash.replace("#",""); if(VIEWS.indexOf(h)>-1) go(h); }
+</script>
+</body>
+</html>
